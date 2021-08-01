@@ -47,6 +47,8 @@ Tools ini bisa digunakan untuk konfigurasi sekaligus monitoring software dan ser
 
 # Konfigurasi
 
+
+
 [[https://1.bp.blogspot.com/-z8Q4gOq5GbI/YQQCPM-0-dI/AAAAAAAANb0/FGeHT1N1qMAuQ4H7n4y8JSp4TlLF1wvzQCLcBGAsYHQ/w640-h316/Screenshot_1.png]]
 
 [[https://1.bp.blogspot.com/-zXcYckOJceM/YQQCS4HwWmI/AAAAAAAANcc/636DR3JbKXcS_uVBQlwqe0FEsuXyV1CdQCLcBGAsYHQ/w640-h184/Screenshot_2.png]]
