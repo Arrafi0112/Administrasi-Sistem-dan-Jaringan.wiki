@@ -47,19 +47,53 @@ Tools ini bisa digunakan untuk konfigurasi sekaligus monitoring software dan ser
 
 # Konfigurasi
 
+1. Aktifkan debiannya terlebih dahulu kemudian loginnya menggunakan aplikasi Putty.
 
+[[https://1.bp.blogspot.com/-N3ouKBLwDL8/YQgo128DJ9I/AAAAAAAANds/r7UzC3eTGgIFXlYTZ8StBfRoGAwOz24uQCLcBGAsYHQ/w640-h184/Screenshot_35.png]]
+
+2. Periksan terlebih dahulu repo dari debiannya apakah sudah ada atau belum, jika belum ada bisa dilihat di link ini: [repo debian 9](https://www.linuxsec.org/2019/01/repo-lokal-debian-stretch.html)
+
+> nano /etc/apt/sources.list
 
 [[https://1.bp.blogspot.com/-z8Q4gOq5GbI/YQQCPM-0-dI/AAAAAAAANb0/FGeHT1N1qMAuQ4H7n4y8JSp4TlLF1wvzQCLcBGAsYHQ/w640-h316/Screenshot_1.png]]
 
+3. Kemudian cek IP Address yang terkoneksi dengan internet.
+
+> ip a
+
+/
+
+> ifconfig
+
 [[https://1.bp.blogspot.com/-zXcYckOJceM/YQQCS4HwWmI/AAAAAAAANcc/636DR3JbKXcS_uVBQlwqe0FEsuXyV1CdQCLcBGAsYHQ/w640-h184/Screenshot_2.png]]
+
+4. Lakukan update pada repositori yang telah dimasukan dan tunggu hingga proses update selesai.
+
+> apt-get update
 
 [[https://1.bp.blogspot.com/-NJIw56tdYVE/YQQCT2OP6TI/AAAAAAAANcs/yRCNg_kyQ-cihbqcVitjbOOZbLHqgYudwCLcBGAsYHQ/w640-h240/Screenshot_3.png]]
 
+5. Kemudian tambahkan repo ajentinya.
+
+> wget http://repo.ajenti.org/debian/key -O- | apt-key add-
+
 [[https://1.bp.blogspot.com/-6RZQqR8-cuY/YQQCUDNi1ZI/AAAAAAAANcw/lwXQaWgPGTcF6z4q4OnsUi-Q8FAHiIFFgCLcBGAsYHQ/w640-h222/Screenshot_4.png]]
+
+6. Masukan repository ajenti ke dalam source list menggunakan perintah echo
+
+> echo "deb http://repo.ajenti.org/debian main main debian"| tee -a /etc/apt/sources.list
 
 [[https://1.bp.blogspot.com/-jXaSPf0kPRw/YQQCUeMiekI/AAAAAAAANc0/x89Wp8tyeEk4xoGi_C2mET6qA1JwVW96gCLcBGAsYHQ/w640-h52/Screenshot_5.png]]
 
+7. Lakukan update lagi terhadap repositorynya.
+
+> apt-get update
+
 [[https://1.bp.blogspot.com/-YnpH7b1Tr90/YQQCUjJabnI/AAAAAAAANc4/T2DiJQpg60Eim-8iE0HgEm1PgLGgpy_AgCLcBGAsYHQ/w640-h76/Screenshot_6.png]]
+
+8. Kemudian lakukan penginstallan ajenti
+
+> apt-get install ajenti
 
 [[https://1.bp.blogspot.com/-s5QYv7iovow/YQQCVOq9yUI/AAAAAAAANc8/D1Gq1mptiokSAjCWfOjLXaGifhRUPO9KQCLcBGAsYHQ/w640-h452/Screenshot_7.png]]
 
