@@ -97,6 +97,8 @@ Tools ini bisa digunakan untuk konfigurasi sekaligus monitoring software dan ser
 
 [[https://1.bp.blogspot.com/-s5QYv7iovow/YQQCVOq9yUI/AAAAAAAANc8/D1Gq1mptiokSAjCWfOjLXaGifhRUPO9KQCLcBGAsYHQ/w640-h452/Screenshot_7.png]]
 
+9. Kemudian lihat pada sertifikat ajentinya pada bagian default root, default password dan port https.
+
 [[https://1.bp.blogspot.com/-irt65C797Vs/YQQCVUwnG4I/AAAAAAAANdA/y3H80QlH1R0cNA97xV6H4bFQxfw3cavgACLcBGAsYHQ/w640-h524/Screenshot_8.png]]
 
 [[https://1.bp.blogspot.com/-7GparZPJYOU/YQQCVf8kWpI/AAAAAAAANdE/NY7er92JTxQieZjn1xKWO9Ljk-1JctcDgCLcBGAsYHQ/w640-h222/Screenshot_9.png]]
