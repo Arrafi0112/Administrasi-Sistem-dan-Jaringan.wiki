@@ -101,31 +101,63 @@ Tools ini bisa digunakan untuk konfigurasi sekaligus monitoring software dan ser
 
 [[https://1.bp.blogspot.com/-irt65C797Vs/YQQCVUwnG4I/AAAAAAAANdA/y3H80QlH1R0cNA97xV6H4bFQxfw3cavgACLcBGAsYHQ/w640-h524/Screenshot_8.png]]
 
+10. Periksa status layanan ajenti, jika tidak terjadi masalah maka statusnya running.
+
+> service ajenti status
+
 [[https://1.bp.blogspot.com/-7GparZPJYOU/YQQCVf8kWpI/AAAAAAAANdE/NY7er92JTxQieZjn1xKWO9Ljk-1JctcDgCLcBGAsYHQ/w640-h222/Screenshot_9.png]]
+
+11. Sebelum menyalakan OS client pastikan adapter yang digunakan memiliki ip yang satu segment dengan debian server.
+
+[[https://1.bp.blogspot.com/-VpV6p4RUHHg/YQq5uTNB3MI/AAAAAAAANeU/Ihqsa8I-mtgCWFR3JbYytZtjuXEitVvoQCLcBGAsYHQ/w640-h70/Screenshot_40.png]]
+
+12. Buka browser pada OS client kemudian masukan IP dari Debiannya kemudian ada peringatan tentang resiko terhadap keamanan, ini klik advanced.
+
+> https://12.12.12.76:8000
 
 [[https://1.bp.blogspot.com/-bqVDlfBnbfo/YQQCO5nZ-8I/AAAAAAAANb4/6CqFXXwyKeoi5Z9C2V9mgE8R4Mmyxo-pwCLcBGAsYHQ/w640-h306/Screenshot_10.png]]
 
+13. Kemudian ada peringatan lagi lalu klik saja `accept risk and continue`
+
 [[https://1.bp.blogspot.com/-gCFFahhF3a8/YQQCO74joCI/AAAAAAAANbw/HFguXRnf_Z8AW6zmcpuqmzHIXfoAoJGuwCLcBGAsYHQ/w640-h208/Screenshot_11.png]]
+
+14. Masukan default root dan default password sesuai certifikat ketika install ajenti
 
 [[https://1.bp.blogspot.com/-DhTFbDsDSk8/YQQCPsLKOCI/AAAAAAAANb8/O7cod6VWGhY3EUCrRuLUPJFSP0NNTGY_ACLcBGAsYHQ/w640-h627/Screenshot_12.png]]
 
+15. Maka tampilan dashboardnya akan seperti pada gambar dibawah, terlihat nama user dari debian servernya.
+
 [[https://1.bp.blogspot.com/-NSdxYsb2T0I/YQQCP9EcGHI/AAAAAAAANcA/IgxfKEHA4Wwz_8wrVA3BfsUy0OqLp8FjQCLcBGAsYHQ/w640-h378/Screenshot_13.png]]
 
-[[https://1.bp.blogspot.com/-Y8j9QbGNC80/YQQCQOFFyFI/AAAAAAAANcE/s8tw0ylOUxsuKhYEmssHZOLJwesB2JyGQCLcBGAsYHQ/w640-h370/Screenshot_14.png]]
+16. Kemudian klik add widget pada bagian kanan atas.
 
-[[https://1.bp.blogspot.com/-E1daZ_a07a8/YQQCQXrzrmI/AAAAAAAANcI/aNGUEUhuu6wgQr6_iuIqhboGBB2Hydk1gCLcBGAsYHQ/w640-h410/Screenshot_15.png]]
+[[https://1.bp.blogspot.com/-BeEeeycI2Po/YQQCTaVBvaI/AAAAAAAANck/dtiZeBvAsJ0RnPbrrh8Tgm2ZdZlPHLDOQCLcBGAsYHQ/w640-h508/Screenshot_21.png]]
 
-[[https://1.bp.blogspot.com/-jMDk_N6DEzo/YQQCQp4MOyI/AAAAAAAANcM/o2-dyxztgio96endt3tlU8E6b4H3c60rwCLcBGAsYHQ/w640-h122/Screenshot_16.png]]
-
-[[https://1.bp.blogspot.com/-hOjUKuhvC-U/YQQCRbv4hII/AAAAAAAANcQ/tLYySZjdCzwKEsukmf5Megdn_YKLyTcKgCLcBGAsYHQ/w640-h216/Screenshot_17.png]]
-
-[[https://1.bp.blogspot.com/-u5LoNtBwK7k/YQQCR6cbqoI/AAAAAAAANcU/5MwgMNjR4FQu7RK2FNiRxzHWGe-GzUPYgCLcBGAsYHQ/w640-h318/Screenshot_18.png]]
+17. Selanjutnya pilih `immediate traffic` lalu pilih interface yang ingin ditampilkan.
 
 [[https://1.bp.blogspot.com/-eVuFh70m9LY/YQQCSfB_6gI/AAAAAAAANcY/pdA2rFLXCH0QgyhASE-ELyMdXKsMdpX6ACLcBGAsYHQ/w640-h290/Screenshot_19.png]]
 
-[[https://1.bp.blogspot.com/-ppU4o3H6DsI/YQQCTMegiYI/AAAAAAAANcg/NkjUuWXzZIoZz_BYrCBc2GN8IAnFwPqcACLcBGAsYHQ/w640-h308/Screenshot_20.png]]
+18. Maka hasilnya pada bagian bawah kiri di dashboard, ada informasi tentang interface yang dipilih tadi tentang kecepatan trafficnya.
 
-[[https://1.bp.blogspot.com/-BeEeeycI2Po/YQQCTaVBvaI/AAAAAAAANck/dtiZeBvAsJ0RnPbrrh8Tgm2ZdZlPHLDOQCLcBGAsYHQ/w640-h508/Screenshot_21.png]]
+[[https://1.bp.blogspot.com/-Y8j9QbGNC80/YQQCQOFFyFI/AAAAAAAANcE/s8tw0ylOUxsuKhYEmssHZOLJwesB2JyGQCLcBGAsYHQ/w640-h370/Screenshot_14.png]]
+
+19. Selanjutnya lakukan konfigurasi, klik menu `configure` dibawah `dashboard`. Kemudian Ubah bahasa menjadi `en_US`, IP dan Port ubah sesuai kebutuhan saja.
+
+[[https://1.bp.blogspot.com/-E1daZ_a07a8/YQQCQXrzrmI/AAAAAAAANcI/aNGUEUhuu6wgQr6_iuIqhboGBB2Hydk1gCLcBGAsYHQ/w640-h410/Screenshot_15.png]]
+
+20. Kemudian Scroll kebawah lalu klik add user untuk menambahkan user baru pada ajentinya, ketika membuat user baru jangan lupa untuk mengganti username dan passwordnya. Untuk menambahkan permissionnya double klik saja pada user yang ingin ditambah
+
+[[https://1.bp.blogspot.com/-jMDk_N6DEzo/YQQCQp4MOyI/AAAAAAAANcM/o2-dyxztgio96endt3tlU8E6b4H3c60rwCLcBGAsYHQ/w640-h122/Screenshot_16.png]]
+
+21. Jangan lupa disave dan direstart ketika sudah melakukan konfigurasi.
+
+[[https://1.bp.blogspot.com/-hOjUKuhvC-U/YQQCRbv4hII/AAAAAAAANcQ/tLYySZjdCzwKEsukmf5Megdn_YKLyTcKgCLcBGAsYHQ/w640-h216/Screenshot_17.png]]
+
+
+
+[[https://1.bp.blogspot.com/-u5LoNtBwK7k/YQQCR6cbqoI/AAAAAAAANcU/5MwgMNjR4FQu7RK2FNiRxzHWGe-GzUPYgCLcBGAsYHQ/w640-h318/Screenshot_18.png]]
+
+[[https://1.bp.blogspot.com/-ppU4o3H6DsI/YQQCTMegiYI/AAAAAAAANcg/NkjUuWXzZIoZz_BYrCBc2GN8IAnFwPqcACLcBGAsYHQ/w640-h308/Screenshot_20.png]]
 
 [[https://1.bp.blogspot.com/-pDdqFs1SCCU/YQQtexCybVI/AAAAAAAANdk/Cr5ZUat887ABYC8uM4YywHOAVfHeTZgAACLcBGAsYHQ/w548-h640/Screenshot_2.png]]
 
