@@ -125,39 +125,39 @@ Tools ini bisa digunakan untuk konfigurasi sekaligus monitoring software dan ser
 
 [[https://1.bp.blogspot.com/-DhTFbDsDSk8/YQQCPsLKOCI/AAAAAAAANb8/O7cod6VWGhY3EUCrRuLUPJFSP0NNTGY_ACLcBGAsYHQ/w640-h627/Screenshot_12.png]]
 
-15. Maka tampilan dashboardnya akan seperti pada gambar dibawah, terlihat nama user dari debian servernya.
+15. Maka tampilan dashboardnya akan seperti pada gambar dibawah, terlihat nama user dari debian servernya. Kemudian klik add widget pada bagian kanan atas.
 
 [[https://1.bp.blogspot.com/-NSdxYsb2T0I/YQQCP9EcGHI/AAAAAAAANcA/IgxfKEHA4Wwz_8wrVA3BfsUy0OqLp8FjQCLcBGAsYHQ/w640-h378/Screenshot_13.png]]
 
-16. Kemudian klik add widget pada bagian kanan atas.
-
-[[https://1.bp.blogspot.com/-BeEeeycI2Po/YQQCTaVBvaI/AAAAAAAANck/dtiZeBvAsJ0RnPbrrh8Tgm2ZdZlPHLDOQCLcBGAsYHQ/w640-h508/Screenshot_21.png]]
-
 17. Selanjutnya pilih `immediate traffic` lalu pilih interface yang ingin ditampilkan.
 
-[[https://1.bp.blogspot.com/-eVuFh70m9LY/YQQCSfB_6gI/AAAAAAAANcY/pdA2rFLXCH0QgyhASE-ELyMdXKsMdpX6ACLcBGAsYHQ/w640-h290/Screenshot_19.png]]
+[[https://1.bp.blogspot.com/-pDdqFs1SCCU/YQQtexCybVI/AAAAAAAANdk/Cr5ZUat887ABYC8uM4YywHOAVfHeTZgAACLcBGAsYHQ/w548-h640/Screenshot_2.png]]
 
 18. Maka hasilnya pada bagian bawah kiri di dashboard, ada informasi tentang interface yang dipilih tadi tentang kecepatan trafficnya.
 
-[[https://1.bp.blogspot.com/-Y8j9QbGNC80/YQQCQOFFyFI/AAAAAAAANcE/s8tw0ylOUxsuKhYEmssHZOLJwesB2JyGQCLcBGAsYHQ/w640-h370/Screenshot_14.png]]
+[[https://1.bp.blogspot.com/-ppU4o3H6DsI/YQQCTMegiYI/AAAAAAAANcg/NkjUuWXzZIoZz_BYrCBc2GN8IAnFwPqcACLcBGAsYHQ/w640-h308/Screenshot_20.png]]
 
 19. Selanjutnya lakukan konfigurasi, klik menu `configure` dibawah `dashboard`. Kemudian Ubah bahasa menjadi `en_US`, IP dan Port ubah sesuai kebutuhan saja.
 
-[[https://1.bp.blogspot.com/-E1daZ_a07a8/YQQCQXrzrmI/AAAAAAAANcI/aNGUEUhuu6wgQr6_iuIqhboGBB2Hydk1gCLcBGAsYHQ/w640-h410/Screenshot_15.png]]
+[[https://1.bp.blogspot.com/-Y8j9QbGNC80/YQQCQOFFyFI/AAAAAAAANcE/s8tw0ylOUxsuKhYEmssHZOLJwesB2JyGQCLcBGAsYHQ/w640-h370/Screenshot_14.png]]
 
 20. Kemudian Scroll kebawah lalu klik add user untuk menambahkan user baru pada ajentinya, ketika membuat user baru jangan lupa untuk mengganti username dan passwordnya. Untuk menambahkan permissionnya double klik saja pada user yang ingin ditambah
 
-[[https://1.bp.blogspot.com/-jMDk_N6DEzo/YQQCQp4MOyI/AAAAAAAANcM/o2-dyxztgio96endt3tlU8E6b4H3c60rwCLcBGAsYHQ/w640-h122/Screenshot_16.png]]
+[[https://1.bp.blogspot.com/-E1daZ_a07a8/YQQCQXrzrmI/AAAAAAAANcI/aNGUEUhuu6wgQr6_iuIqhboGBB2Hydk1gCLcBGAsYHQ/w640-h410/Screenshot_15.png]]
 
 21. Jangan lupa disave dan direstart ketika sudah melakukan konfigurasi.
 
-[[https://1.bp.blogspot.com/-hOjUKuhvC-U/YQQCRbv4hII/AAAAAAAANcQ/tLYySZjdCzwKEsukmf5Megdn_YKLyTcKgCLcBGAsYHQ/w640-h216/Screenshot_17.png]]
+[[https://1.bp.blogspot.com/-jMDk_N6DEzo/YQQCQp4MOyI/AAAAAAAANcM/o2-dyxztgio96endt3tlU8E6b4H3c60rwCLcBGAsYHQ/w640-h122/Screenshot_16.png]]
 
-
+22. Logout dari akun root kemudian masuk lagi ke login page ajenti, karena tadi sudah mengganti port maka masukan port yang telah dikonfigurasi kemudian login menggunakan akun baru.
 
 [[https://1.bp.blogspot.com/-u5LoNtBwK7k/YQQCR6cbqoI/AAAAAAAANcU/5MwgMNjR4FQu7RK2FNiRxzHWGe-GzUPYgCLcBGAsYHQ/w640-h318/Screenshot_18.png]]
 
-[[https://1.bp.blogspot.com/-ppU4o3H6DsI/YQQCTMegiYI/AAAAAAAANcg/NkjUuWXzZIoZz_BYrCBc2GN8IAnFwPqcACLcBGAsYHQ/w640-h308/Screenshot_20.png]]
+23. Maka tampilannya akan seperti pada gambar dibawah, permission yang dimasukan juga akan terlihat.
+
+[[https://1.bp.blogspot.com/-eVuFh70m9LY/YQQCSfB_6gI/AAAAAAAANcY/pdA2rFLXCH0QgyhASE-ELyMdXKsMdpX6ACLcBGAsYHQ/w640-h290/Screenshot_19.png]]
+
+
 
 [[https://1.bp.blogspot.com/-pDdqFs1SCCU/YQQtexCybVI/AAAAAAAANdk/Cr5ZUat887ABYC8uM4YywHOAVfHeTZgAACLcBGAsYHQ/w548-h640/Screenshot_2.png]]
 
