@@ -157,8 +157,21 @@ Tools ini bisa digunakan untuk konfigurasi sekaligus monitoring software dan ser
 
 [[https://1.bp.blogspot.com/-eVuFh70m9LY/YQQCSfB_6gI/AAAAAAAANcY/pdA2rFLXCH0QgyhASE-ELyMdXKsMdpX6ACLcBGAsYHQ/w640-h290/Screenshot_19.png]]
 
+24. Masuk ke menu `plugin` kemudian cari nginx dan samba kemudian download kedua hal tersebut.
 
+[[https://1.bp.blogspot.com/-Lt-PGoY3WGk/YQvlnBqNTaI/AAAAAAAANeg/Im10b7ydwgcMQC90S_o0xuaWLzOsBVUagCLcBGAsYHQ/w640-h256/Screenshot_nginx.png]]
 
-[[https://1.bp.blogspot.com/-pDdqFs1SCCU/YQQtexCybVI/AAAAAAAANdk/Cr5ZUat887ABYC8uM4YywHOAVfHeTZgAACLcBGAsYHQ/w548-h640/Screenshot_2.png]]
+25. Jika sudah mengklik download maka akan masuk ke termmina lalu ketik y untuk melanjutkan penginstallan nginx.
 
-[[https://1.bp.blogspot.com/-S5QXKHwwSoI/YQQCTRoifGI/AAAAAAAANco/iNcrEv4ntk4LF1K667tl6JH80PjaW-vpACLcBGAsYHQ/w640-h506/Screenshot_22.png]]
+[[https://1.bp.blogspot.com/-96_Uqk2ieE0/YQvlmy3EBKI/AAAAAAAANec/MO0tEUM0bdESOjcl2cuQ5US7Uy5DEugIgCLcBGAsYHQ/w640-h482/Download%2Bnginx.png]]
+
+26. Kalo udah selesai maka ada label `installation complete!`.
+
+[[https://1.bp.blogspot.com/-o7474qmQKpU/YQvlnAfKoNI/AAAAAAAANek/QQ1Bg6X2fXQnZCzp3q_dcPfS1WyHv0g1wCLcBGAsYHQ/w640-h104/installation%2Bcomplete.png]]
+
+27. Kemudian lakukan penegetesan pada nginx dengan memasukan ip addressnya saja, jika tidak terjadi kesalahan dalam penginstalan maka tampilan akan seperti pada gambar dibawah.
+
+[[https://1.bp.blogspot.com/-4TaApz-tt1E/YQvuMlw4PfI/AAAAAAAANe0/k-FdyZwZhsEXVKQDPDLpeh6Db8qwolHuQCLcBGAsYHQ/w640-h216/Screenshot_17.png]]
+
+28. 
+
