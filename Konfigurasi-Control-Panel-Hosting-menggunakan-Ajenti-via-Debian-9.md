@@ -173,5 +173,9 @@ Tools ini bisa digunakan untuk konfigurasi sekaligus monitoring software dan ser
 
 [[https://1.bp.blogspot.com/-4TaApz-tt1E/YQvuMlw4PfI/AAAAAAAANe0/k-FdyZwZhsEXVKQDPDLpeh6Db8qwolHuQCLcBGAsYHQ/w640-h216/Screenshot_17.png]]
 
-28. 
+28. Lalu buat File samba baru pada service samba kemudian test menggunakan client windows dengan tekan `windows+r` kemudian masukan ipnya dengan format `\\.192.168.43.9`. jika konfigurasi benar maka tampilan akan seperti pada gambar dibawah.
 
+
+[[https://1.bp.blogspot.com/-LUnYde1kYi8/YQvuMpPoQTI/AAAAAAAANe4/toSVv97r6NIh7dxeB9BtlpWg6PH3fhEpgCLcBGAsYHQ/w640-h198/Screenshot_30.png]]
+
+*ip berubah karena mengganti jaringan internetnya.
