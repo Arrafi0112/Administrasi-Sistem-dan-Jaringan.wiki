@@ -49,7 +49,7 @@ Tools ini bisa digunakan untuk konfigurasi sekaligus monitoring software dan ser
 
 1. Aktifkan debiannya terlebih dahulu kemudian loginnya menggunakan aplikasi Putty.
 
-[[https://1.bp.blogspot.com/-N3ouKBLwDL8/YQgo128DJ9I/AAAAAAAANds/r7UzC3eTGgIFXlYTZ8StBfRoGAwOz24uQCLcBGAsYHQ/w640-h184/Screenshot_35.png]]
+[[https://1.bp.blogspot.com/-jv-MCnRIkuA/YQwI4w3_BHI/AAAAAAAANfE/9QNWwn5wTJkhfFT_Th5p6hQ2t9w5FNK-QCLcBGAsYHQ/w640-h238/Screenshot_41.png]]
 
 2. Periksan terlebih dahulu repo dari debiannya apakah sudah ada atau belum, jika belum ada bisa dilihat di link ini: [repo debian 9](https://www.linuxsec.org/2019/01/repo-lokal-debian-stretch.html)
 
@@ -75,7 +75,7 @@ Tools ini bisa digunakan untuk konfigurasi sekaligus monitoring software dan ser
 
 5. Kemudian tambahkan repo ajentinya.
 
-> wget http://repo.ajenti.org/debian/key -O- | apt-key add-
+> wget http://repo.ajenti.org/debian/key -O- | apt-key add -
 
 [[https://1.bp.blogspot.com/-6RZQqR8-cuY/YQQCUDNi1ZI/AAAAAAAANcw/lwXQaWgPGTcF6z4q4OnsUi-Q8FAHiIFFgCLcBGAsYHQ/w640-h222/Screenshot_4.png]]
 
