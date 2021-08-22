@@ -164,3 +164,25 @@ apabila terjadi trouble ketika melakukan ping maka pada adapter 1 atau bridge ad
 > cp index.html /home/dewapongo/
 
 [[https://1.bp.blogspot.com/-ks4jcAwjtSM/YSDKUi8fAeI/AAAAAAAANig/Gx5wrB1XJj4l_FGlvyDBTki23403g-SQQCLcBGAsYHQ/w640-h88/Screenshot_34.png]]
+
+22. Masuk ke `index.html` kemudian ganti pada bagian `<title> </title> dan juga `<span> </span>`
+
+[[https://1.bp.blogspot.com/-2t6oNAp7nvo/YSDKVNTwmJI/AAAAAAAANik/B6TLze2NlyQLilIeVHHqHa3hxEiZlMYJQCLcBGAsYHQ/w640-h348/Screenshot_35.png]]
+
+[[https://1.bp.blogspot.com/-io-jATz5OQc/YSDKVSLHQmI/AAAAAAAANio/c4OzzJ5T3MI3tIhkm6fC63UANOjruGl8wCLcBGAsYHQ/w640-h372/Screenshot_36.png]]
+
+23. Lakukan restart pada layanan apache2
+
+> /etc/init.d/apache2 restart
+
+[[https://1.bp.blogspot.com/-2C4mnMK7TBY/YSDKW7jJANI/AAAAAAAANjA/13dH47C4CSwOTnPZtnP1fHOLNr2BCE_VwCLcBGAsYHQ/w640-h48/Screenshot_41.png]]
+
+24. Kemudian masuk ke konfigurasi `/etc/sysctl.conf` kemudian hapus tanda pagar pada `net.ipc4.ip_forward-1`.
+
+[[https://1.bp.blogspot.com/-QjLXdbMasAk/YSDKXmKEBqI/AAAAAAAANjI/PJ9ve7fKIBIqT8I1B4Wmsvei3n7AQx9WACLcBGAsYHQ/w640-h390/Screenshot_43.png]]
+
+25. Setelah itu coba cek lagi apakah konfigurasi `sysctl.conf` berhasil terubah atau tidak. jika angkanya adalah 1 maka konfigurasi berhasil terubah.
+
+[[https://1.bp.blogspot.com/-pNGBcswLZQo/YSDKXmVbixI/AAAAAAAANjM/TTvsi2LEVbs3NgU8fjL7lClakbCuY_o4gCLcBGAsYHQ/w640-h58/Screenshot_44.png]]
+
+26. 
