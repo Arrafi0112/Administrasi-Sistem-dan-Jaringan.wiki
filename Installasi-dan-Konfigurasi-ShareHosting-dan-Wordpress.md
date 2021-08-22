@@ -95,4 +95,62 @@ Di tahun 2004, kedua progammer itu berhasil merilis WordPress 1.0 dengan fungsi-
 
 [[https://1.bp.blogspot.com/-aT7lT3Q4FdE/YSDKPL3i-pI/AAAAAAAANhM/IHzvQUFzoI8RjpNGB5uY0R_scVedmxpwQCLcBGAsYHQ/w640-h436/Screenshot_15.png]]
 
-13
+apabila terjadi trouble ketika melakukan ping maka pada adapter 1 atau bridge adapter, klik `adnvanced` kemudian unceklis pada `cable connected`.
+
+
+
+13. Selanjutnya lakukan uji coba menggunakan perintah `nslookup` pada setiap DNSnya.
+
+[[https://1.bp.blogspot.com/-3LRd2HYYlig/YSDKPJep5HI/AAAAAAAANhQ/boo8nDfP7LIXSRdbz8lUkOdLpq583OeXgCLcBGAsYHQ/w640-h454/Screenshot_16.png]]
+
+14. Lalu lakukan juga uji coba dengan command `dig` pada DNS yang sudah dibuat.
+
+[[https://1.bp.blogspot.com/-jYA2jhizfa8/YSDKP4lZxKI/AAAAAAAANhc/fCnnLtitF-kBynoZ78c8NW_MM_iB8vK7QCLcBGAsYHQ/w640-h380/Screenshot_19.png]
+
+[[https://1.bp.blogspot.com/-lTHa8atNHBA/YSDKQsVOQ5I/AAAAAAAANhk/zXLsEINyq8shOE3Xz0MGPCTOldxhAhxSwCLcBGAsYHQ/w640-h398/Screenshot_20.png]]
+
+[[https://1.bp.blogspot.com/-PfURCBMx-0I/YSDKQvxnFHI/AAAAAAAANho/MdncCrXMqEg-V3UbEk2w3EAAzJ8Zn-U2gCLcBGAsYHQ/w640-h404/Screenshot_21.png]]
+
+15. Lakukan konfigurasi pada `/etc/apache/apache2.conf` lalu pada `<Directory /var/www/>` ubah menjadi `<Directory /home/>`.
+
+[[https://1.bp.blogspot.com/-BLfYkALXxVE/YSDKRvcoQpI/AAAAAAAANhw/pMWFUAoDC04OqI5ehRt2lS-n1YoItQq9QCLcBGAsYHQ/w640-h444/Screenshot_23.png]]
+
+16. Pindah ke directori `/etc/apache/sites-available` kemudian copy file `000-default.conf` dan ganti namanya untuk konfigurasi dari masing masing DNS.
+
+> cp 000-default.conf interenetpongo.conf
+<br> cp 000-default.conf contektugasrafi.conf
+<br> cp 000-default.conf dewapongo.conf
+
+[[https://1.bp.blogspot.com/-ZSl3M_2gcoc/YSDKRxG5acI/AAAAAAAANh4/pOvchC-eZyIzWWD1g6Wc_BlnsMQ1PgjjQCLcBGAsYHQ/w640-h48/Screenshot_25.png]]
+
+17. Kemudian masuk ke konfigurasi yang sudah dicopy, Hapus tanda `#` pada bagian `Servername` kemudian tambahkan nama DNS yang digunakan dan DocumentRoot masukan `/home/namauser untuk dns`. 
+
+[[https://1.bp.blogspot.com/-5fGHyQnuTr8/YSDKSUMbf-I/AAAAAAAANh8/jTPc57Jabfg4ILs1fAIPh8w3s_4phjb6QCLcBGAsYHQ/w640-h378/Screenshot_26.png]]
+
+[[https://1.bp.blogspot.com/-dg1bEZpnKrY/YSDKdciHM-I/AAAAAAAANkg/g0TgyBNxDu4eCq4CsAH31TmBNPUgrQW6ACLcBGAsYHQ/w640-h268/Screenshot_63.png]]
+
+[[https://1.bp.blogspot.com/-6ocmbxURpl4/YSDKi70K5DI/AAAAAAAANl0/5iOKwzT86wQ_75omxOEHvUHK-7PhR8spACLcBGAsYHQ/w640-h330/Screenshot_82.png]]
+
+18. Disable terlebih dahulu site apache yang sedang menyala.
+
+> a2dissite 000-default.conf
+
+[[https://1.bp.blogspot.com/-0PjkTtwbF7o/YSDKTHrCzYI/AAAAAAAANiI/B6EXpGFfTxsNRtecveBPEVOl_diChINowCLcBGAsYHQ/w640-h78/Screenshot_29.png]]
+
+19. Setelah menonaktifkan site apache2 kemudian nyala site yang sudah dibuat untuk DNS.
+
+> a2ensite internetpongo.conf
+
+> a2ensite contektugasrafi.conf
+
+> a2enstie dewapongo.conf
+
+20. Buat user baru tetapi user yang akan dibuat harus sesuai dengan konfigurasi DocumentRoot sebelumnya.
+
+> adduser internetpongo
+
+> adduser contektugasrafi
+
+> adduser dewapongo
+
+[[https://1.bp.blogspot.com/-JGQF3Rri71c/YSDKT5RHaZI/AAAAAAAANiU/qouGFFIKNRc9ih-P6uQ3BCOjTmGa1BopQCLcBGAsYHQ/w640-h334/Screenshot_31.png]]
