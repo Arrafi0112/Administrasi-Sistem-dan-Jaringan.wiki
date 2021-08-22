@@ -347,4 +347,26 @@ apabila terjadi trouble ketika melakukan ping maka pada adapter 1 atau bridge ad
 
 [[https://1.bp.blogspot.com/-9mLPBGP_8Hs/YSDKnkA8kXI/AAAAAAAANm8/tzYRJfcNK18O7934skLWKkrWuvHeJohoQCLcBGAsYHQ/w640-h68/Screenshot_99.png]]
 
-49. Ke
+49. Masuk ke browser client kemudian masukan DNS Servernya beserta `/wordpress/wp-admin` lalu pilih bahasa `English (United States).
+
+[[https://1.bp.blogspot.com/-SkeG8nlpuLc/YSDKK41it7I/AAAAAAAANgU/p7XN73P6teAR9xGul_cZ-q_UwUFeKom8wCLcBGAsYHQ/w640-h378/Screenshot_100.png]]
+
+50. Klik ayo pada bagian ini.
+
+[[https://1.bp.blogspot.com/-mm8WyvqxCr0/YSDKL9m_V5I/AAAAAAAANgc/IoOpRAqdiSQGysXSJJ7dNr_y8gNwOQ7zQCLcBGAsYHQ/w640-h384/Screenshot_102.png]]
+
+51. Kemudian masukan nama database yang digunakan, lalu user dari mysql yang sudah dibuat dan juga passwordnya.
+
+[[https://1.bp.blogspot.com/-OxanCUjAObQ/YSDKMtBQt2I/AAAAAAAANgo/R-8tEPXMwc02lQhNagAylvO-cyCeXeHHgCLcBGAsYHQ/w640-h456/Screenshot_105.png]]
+
+52. Masuk kan judul situs dan nama pengguna, jangan lupa untuk mengganti password yang kuat dan masukan emailnya.
+
+[[https://1.bp.blogspot.com/-HP3nnRHQcR4/YSDKNAOzMlI/AAAAAAAANgw/ejy0_jxR_Ts3pOvtr3d-xaVPJJFicv57wCLcBGAsYHQ/w640-h512/Screenshot_107.png]]
+
+53. Masukan nama pengguna dan password tadi.
+
+[[https://1.bp.blogspot.com/-3m49hK8MGN8/YSDKNngz4qI/AAAAAAAANg0/qH3nXSd8KygO2CRB5QGuSw2udM6HAlPpQCLcBGAsYHQ/w640-h500/Screenshot_108.png]]
+
+54. Maka begini lah tampilan dashboard dari wordpress.
+
+[[https://1.bp.blogspot.com/-_rYqhDd9wF0/YSDKNu-Bf9I/AAAAAAAANg4/KktzWqVB1iQmPHVbkgQ0KqUd5m7E15r1QCLcBGAsYHQ/w640-h358/Screenshot_109.png]]
