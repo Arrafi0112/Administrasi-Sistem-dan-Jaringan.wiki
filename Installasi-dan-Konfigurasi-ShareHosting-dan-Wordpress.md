@@ -257,5 +257,47 @@ apabila terjadi trouble ketika melakukan ping maka pada adapter 1 atau bridge ad
 
 [[https://1.bp.blogspot.com/-nrB6fVSaxEM/YSDKgkQKY2I/AAAAAAAANlQ/XYUYo6ttb0Qwxqz6KzpI7GrVPj5FoQA1QCLcBGAsYHQ/w640-h92/Screenshot_74.png]]
 
-37. kemudian masuk Directory `/home/user` Kemudian buat file `info.php` dengan perintah `nano`
+37. kemudian masuk Directory `/home/user` Kemudian buat file `info.php` dengan perintah `nano`.
+
+> <?php
+<br>phpinfo()
+<br>?>
+
+38. Cek versi php pada setiap DNS yang dibuat dengan menambahkan `/info.php` ketika mencari nama DNS di browser client.
+
+[[https://1.bp.blogspot.com/-GD7H85eWFoY/YSDKhyAL7_I/AAAAAAAANlk/DNJBSZ-kFZ0q1NxBxftubNw24KeB16nFgCLcBGAsYHQ/w640-h380/Screenshot_79.png]]
+
+[[https://1.bp.blogspot.com/-_TdyZLRVc-Y/YSDKjjQwV2I/AAAAAAAANmA/mwRlP3Ba3t4KmyCF7qJqEwfcnkkBK5mggCLcBGAsYHQ/w640-h378/Screenshot_85.png]]
+
+[[https://1.bp.blogspot.com/-fMPWi7nlxCM/YSDKj9xyBZI/AAAAAAAANmE/yih7udMuXXcXub8HeXYA-hLb2x14Pt38gCLcBGAsYHQ/w640-h378/Screenshot_86.png]]
+
+39. Login ke mysql menggunakan user root kemudian masukan password yang sudah dibuat.
+
+> mysql -u root -p
+
+[[https://1.bp.blogspot.com/-fjy3JgFuyyI/YSDKkIbngPI/AAAAAAAANmI/dExc3MWfBmAZX7WHMSc_a488PE02vU7VgCLcBGAsYHQ/w640-h46/Screenshot_87.png]]
+
+40. Kemudian buat database untuk wordpress yang akan di masukan pada DNS yang sudah dibuat.
+
+> create database internetpongo_db
+
+> create database contektugasrafi_db
+
+> create database dewapongo_db
+
+[[https://1.bp.blogspot.com/-PUS75bbsTk4/YSDKkv5PtqI/AAAAAAAANmQ/LQTBhpNbQNskew0SbbIbS5TqpNxMfbMVACLcBGAsYHQ/w640-h214/Screenshot_89.png]]
+
+41. Kemudian lihat apakah databasenya.
+
+> show database
+
+[[https://1.bp.blogspot.com/-9B6wEXvrprs/YSDKlAl_cvI/AAAAAAAANmY/4r5a6AZUPVI9YqnO1cFRTeF-v3IBRv80QCLcBGAsYHQ/w640-h420/Screenshot_90.png]]
+
+42. Buat user baru selain root kemudian jangan lupa masukan passwordnya juga.
+
+> create user `humsnenek`@`localhost` identified by `cucunenek123`;
+
+[[https://1.bp.blogspot.com/-M1WbZJuQQsE/YSDKlfuBcXI/AAAAAAAANmc/-MA6I6dY_2kSsVUPfGdG33jLmJeOTRZRwCLcBGAsYHQ/w640-h52/Screenshot_91.png]]
+
+43. Berikan hak akses ke database DNSnya ke user yang baru dibuat tadi.
 
