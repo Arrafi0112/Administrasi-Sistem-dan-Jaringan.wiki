@@ -295,9 +295,56 @@ apabila terjadi trouble ketika melakukan ping maka pada adapter 1 atau bridge ad
 
 42. Buat user baru selain root kemudian jangan lupa masukan passwordnya juga.
 
-> create user `humsnenek`@`localhost` identified by `cucunenek123`;
+> create user 'humsnenek'@'localhost' identified by 'cucunenek123';
 
 [[https://1.bp.blogspot.com/-M1WbZJuQQsE/YSDKlfuBcXI/AAAAAAAANmc/-MA6I6dY_2kSsVUPfGdG33jLmJeOTRZRwCLcBGAsYHQ/w640-h52/Screenshot_91.png]]
 
 43. Berikan hak akses ke database DNSnya ke user yang baru dibuat tadi.
 
+> grant all on internetpongo_db.* to 'humsnenek'@'localhost' identified by 'cucunenek123';
+
+> grant all on contektugasrafi_db* to 'humsnenek'@'localhost' identified by 'cucunenek123';
+
+> grant all on dewapongo_db* to 'humsnenek'@'localhost' identified by 'cucunenek123';
+
+[[https://1.bp.blogspot.com/-Bc_Ede63MhU/YSDKl2pDEEI/AAAAAAAANmk/8-xFs8hWvVQ9CguQSS_k4kuk3-G5UUkogCLcBGAsYHQ/w640-h206/Screenshot_93.png]]
+
+44. Kemudian jangan lupa konfigurasi flush privileges.
+
+> flush privileges
+
+[[https://1.bp.blogspot.com/-5QbSh2rj0D8/YSDKmJBy9oI/AAAAAAAANmo/ZNqLDm6KGhMX9x6DjOE6_W8219kz6Ga8gCLcBGAsYHQ/w640-h96/Screenshot_94.png]]
+
+45. Download tar dari wordpress pada directory `/tmp`.
+
+> cd /tmp && https://wordpress.org/latest.tar
+
+[[https://1.bp.blogspot.com/-4U2UDBe0pQ8/YSDKmhmFacI/AAAAAAAANmw/V-MenXt5Q00fXaYu2MLxmXIAEXxgho0igCLcBGAsYHQ/w640-h144/Screenshot_96.png]]
+
+46. Ekstrak tar wordpress yang sudah didownload.
+
+> tar -xvf latest.tar.gz
+
+[[https://1.bp.blogspot.com/-2eokcv8kF1U/YSDKm0yPUYI/AAAAAAAANm0/8yROoFj2tIAVYOf0oT8I5hgxGCCXFbU5gCLcBGAsYHQ/w640-h38/Screenshot_97.png]]
+
+47. Kemudian copy file wordpress yang sudah diekstract ke setiap user DNS.
+
+> cp -R wordpress /home/internetpongo
+
+> cp -R wordpress /home/contektugasrafi
+
+> cp -R wordpress /home/dewapongo
+
+[[https://1.bp.blogspot.com/-BzPohDeQrrs/YSDKnAqOdXI/AAAAAAAANm4/BS2e22jbTTYMgAZOLRM0GSfyLCpSwo6qQCLcBGAsYHQ/w640-h76/Screenshot_98.png]]
+
+48. Kemudian ubah kepemilikan pada `www-data:www-data` disetiap directory user DNS.
+
+> chown -R www-data:www-data /home/internetpongo/wordpress/
+
+> chown -R www-data:www-data /home/contektugasrafi/wordpress/
+
+> chown -R www-data:www-data /home/dewapongo/wordpress/
+
+[[https://1.bp.blogspot.com/-9mLPBGP_8Hs/YSDKnkA8kXI/AAAAAAAANm8/tzYRJfcNK18O7934skLWKkrWuvHeJohoQCLcBGAsYHQ/w640-h68/Screenshot_99.png]]
+
+49. Ke
