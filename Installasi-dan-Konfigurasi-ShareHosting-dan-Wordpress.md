@@ -97,15 +97,13 @@ Di tahun 2004, kedua progammer itu berhasil merilis WordPress 1.0 dengan fungsi-
 
 apabila terjadi trouble ketika melakukan ping maka pada adapter 1 atau bridge adapter, klik `adnvanced` kemudian unceklis pada `cable connected`.
 
-
-
 13. Selanjutnya lakukan uji coba menggunakan perintah `nslookup` pada setiap DNSnya.
 
 [[https://1.bp.blogspot.com/-3LRd2HYYlig/YSDKPJep5HI/AAAAAAAANhQ/boo8nDfP7LIXSRdbz8lUkOdLpq583OeXgCLcBGAsYHQ/w640-h454/Screenshot_16.png]]
 
 14. Lalu lakukan juga uji coba dengan command `dig` pada DNS yang sudah dibuat.
 
-[[https://1.bp.blogspot.com/-jYA2jhizfa8/YSDKP4lZxKI/AAAAAAAANhc/fCnnLtitF-kBynoZ78c8NW_MM_iB8vK7QCLcBGAsYHQ/w640-h380/Screenshot_19.png]
+[[https://1.bp.blogspot.com/-jYA2jhizfa8/YSDKP4lZxKI/AAAAAAAANhc/fCnnLtitF-kBynoZ78c8NW_MM_iB8vK7QCLcBGAsYHQ/w640-h380/Screenshot_19.png]]
 
 [[https://1.bp.blogspot.com/-lTHa8atNHBA/YSDKQsVOQ5I/AAAAAAAANhk/zXLsEINyq8shOE3Xz0MGPCTOldxhAhxSwCLcBGAsYHQ/w640-h398/Screenshot_20.png]]
 
@@ -145,6 +143,8 @@ apabila terjadi trouble ketika melakukan ping maka pada adapter 1 atau bridge ad
 
 > a2enstie dewapongo.conf
 
+[[https://1.bp.blogspot.com/-C12rkRBecYY/YSDKTvP1PSI/AAAAAAAANiQ/s73Qx2Egz1YEaHsty0676gDkidv5b2n1gCLcBGAsYHQ/w640-h226/Screenshot_30.png]]
+
 20. Buat user baru tetapi user yang akan dibuat harus sesuai dengan konfigurasi DocumentRoot sebelumnya.
 
 > adduser internetpongo
@@ -154,3 +154,13 @@ apabila terjadi trouble ketika melakukan ping maka pada adapter 1 atau bridge ad
 > adduser dewapongo
 
 [[https://1.bp.blogspot.com/-JGQF3Rri71c/YSDKT5RHaZI/AAAAAAAANiU/qouGFFIKNRc9ih-P6uQ3BCOjTmGa1BopQCLcBGAsYHQ/w640-h334/Screenshot_31.png]]
+
+21. Masuk ke directory `/var/www/html` kemudian copy `index.html` ke Directory root yang dikonfigurasi di `internetpongo.conf` , `contektugasrafi.conf` dan `dewapongo.conf`
+
+> cp index.html /home/interentpongo/
+
+> cp index.html /home/contektugasrafi/
+
+> cp index.html /home/dewapongo/
+
+[[https://1.bp.blogspot.com/-ks4jcAwjtSM/YSDKUi8fAeI/AAAAAAAANig/Gx5wrB1XJj4l_FGlvyDBTki23403g-SQQCLcBGAsYHQ/w640-h88/Screenshot_34.png]]
