@@ -185,4 +185,49 @@ apabila terjadi trouble ketika melakukan ping maka pada adapter 1 atau bridge ad
 
 [[https://1.bp.blogspot.com/-pNGBcswLZQo/YSDKXmVbixI/AAAAAAAANjM/TTvsi2LEVbs3NgU8fjL7lClakbCuY_o4gCLcBGAsYHQ/w640-h58/Screenshot_44.png]]
 
-26. 
+26. Lakukan penginstallan `iptables-persistent`.
+
+> apt-get install iptables-persistent
+
+[[https://1.bp.blogspot.com/-NEN1Y5ClPvQ/YSDKX-obaJI/AAAAAAAANjQ/yVaHNQAFDbgbZwD1tTcd3q7jCN68RApvQCLcBGAsYHQ/w640-h24/Screenshot_45.png]]
+
+27. Pada rules IPV4 dan IPV6 pilih yes saja.
+
+[[https://1.bp.blogspot.com/-K4E3xV13bBY/YSDKYVT39PI/AAAAAAAANjY/mvmFcB4qnlsXd7NvJk6n1YY1tr2hHP7AACLcBGAsYHQ/w640-h158/Screenshot_47.png]]
+
+[[https://1.bp.blogspot.com/-sLilreAw_G8/YSDKYjti60I/AAAAAAAANjc/QSph2nEW5o0UQQYnZPGS2HyomBrqRxXNwCLcBGAsYHQ/w640-h158/Screenshot_48.png]]
+
+28. Kemudian Buat rules iptables pada `enp0s3`.
+
+> ipstable -t nat -A POSTROUTING -o enp0s3 -j MASQUERADE
+
+[[https://1.bp.blogspot.com/-k-Qwzhm8Rlc/YSDKY1q90OI/AAAAAAAANjg/Hx6vnXmGsZQavOZFxbjs7jBDecTbKgTYwCLcBGAsYHQ/w640-h20/Screenshot_49.png]]
+
+29. Kemudian simpan rule iptables yang baru dibuat.
+
+> iptables-save >/etc/iptables/rules.v4
+
+[[https://1.bp.blogspot.com/-Wu1H-WbHVcg/YSDKZbNYwmI/AAAAAAAANjo/oaCVdcIXSOEqm5jFZ_eg_etiD6pPXNSRACLcBGAsYHQ/w640-h26/Screenshot_50.png]]
+
+30. Kemudian periksa apakah rules iptablesnya sudah bener terubah atau tidak. dilihat pada gambar dibawah, rule iptablesnya sudah berubah.
+
+> iptables -t nat -L
+
+[[https://1.bp.blogspot.com/-mLQqBWZ1nD8/YSDKZ11V2HI/AAAAAAAANjs/HlNXOF7QTaED91pBPCPzW8vXEeqdBrDHgCLcBGAsYHQ/w640-h270/Screenshot_51.png]]
+
+31. Pada interface `host only` client ubah ipv4 menjadi static kemudian masukan ip address yang masih satu segment atau satu jaringan dengan interface `hostpnly` server.
+
+31. Lakukan `ping` ke masing masing DNS yang sudah dibuat.
+
+[[https://1.bp.blogspot.com/-GzJineSB1NU/YSDKakZ0aFI/AAAAAAAANj4/838Tu_Hx7oMCpwKsf6RerniMGDdsOPHDgCLcBGAsYHQ/w640-h278/Screenshot_54.png]]
+
+[[https://1.bp.blogspot.com/-kXGnsF0PU9U/YSDKasaoTmI/AAAAAAAANj8/-x-VFK7evaoSnICGrN2Ni5uPN27mH8ZTACLcBGAsYHQ/w640-h264/Screenshot_55.png]]
+
+[[https://1.bp.blogspot.com/-La5S0an1fAE/YSDKaw_hD1I/AAAAAAAANkA/BU010YnkshMF-PYKIxOIpeh_vzc38Se9wCLcBGAsYHQ/w640-h264/Screenshot_56.png]]
+
+32. Buka aplikasi browser diclient kemudain masukan DNS Servernya. Jika konfigurasi berhasil maka akan muncul tampilan web dari apache.
+
+[[https://1.bp.blogspot.com/-GUIzjDlDBJg/YSDKd3LtBYI/AAAAAAAANkk/1ATH3cFkCY8IxNoJ8Eyl0FRrEm2g195VACLcBGAsYHQ/w640-h380/Screenshot_64.png]]
+
+[[https://1.bp.blogspot.com/-yVkL-cXQeKw/YSDKeOXPyMI/AAAAAAAANko/dT1qeBz6PCYpFkP8E-P2mTCFLWPGUA6WQCLcBGAsYHQ/w640-h380/Screenshot_65.png]]
+
