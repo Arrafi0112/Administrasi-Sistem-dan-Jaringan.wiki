@@ -231,3 +231,31 @@ apabila terjadi trouble ketika melakukan ping maka pada adapter 1 atau bridge ad
 
 [[https://1.bp.blogspot.com/-yVkL-cXQeKw/YSDKeOXPyMI/AAAAAAAANko/dT1qeBz6PCYpFkP8E-P2mTCFLWPGUA6WQCLcBGAsYHQ/w640-h380/Screenshot_65.png]]
 
+[[https://1.bp.blogspot.com/-apEQN-BeTls/YSDKeNvO3bI/AAAAAAAANks/jkCXcQ6Cng09Vag9DwK_n0VmkksDI2pWgCLcBGAsYHQ/w640-h378/Screenshot_66.png]]
+
+33. Kemudian lakukan penginstallan `mariadb-server` dan `mariadb-client`.
+
+> apt-get install mariadb-server mariadb-client
+
+[[https://1.bp.blogspot.com/-10so-rL3Rlc/YSDKeuY_syI/AAAAAAAANkw/AicQb6HOmKoJBZjqh4XdRjymfKXCgG6lwCLcBGAsYHQ/w640-h298/Screenshot_67.png]]
+
+34. Lakukan secure installation pada `mysql`. Jika belom ada password tekan enter saja.
+
+[[https://1.bp.blogspot.com/-AlpVF-N4WEU/YSDKfEaJZGI/AAAAAAAANk4/79_p-R8nXjgmi39ewXK_yEMplHV3j44dQCLcBGAsYHQ/w640-h250/Screenshot_69.png]]
+
+35. Ketik Y untuk membuat user root baru kemudian masukan password untuk user root.
+
+[[https://1.bp.blogspot.com/-jJbBS4PsB2I/YSDKfm7CLPI/AAAAAAAANlA/HKED6zgXcRUIlu9kiy5HeQNszTcIUAUrwCLcBGAsYHQ/w640-h178/Screenshot_70.png]]
+
+36. Pilih opsi Y atau Yes saja sampai proses installasi selesai.
+
+[[https://1.bp.blogspot.com/-VUBSP8z7qZ0/YSDKf6AumOI/AAAAAAAANlE/V8Tbg89I9YYFL9vvfPuvd-ryEWtTON9jwCLcBGAsYHQ/w640-h108/Screenshot_71.png]]
+
+[[https://1.bp.blogspot.com/-WbcBt8_vLsQ/YSDKgb205zI/AAAAAAAANlI/yBtUbFyYsdo0-UP795WPzziOdltZMLqXgCLcBGAsYHQ/w640-h134/Screenshot_72.png]]
+
+[[https://1.bp.blogspot.com/-V3hUn_mQFyM/YSDKgeSh10I/AAAAAAAANlM/ovJTWxMSj44JAN9IodI4rOTuFIBVgmrwgCLcBGAsYHQ/w640-h156/Screenshot_73.png]]
+
+[[https://1.bp.blogspot.com/-nrB6fVSaxEM/YSDKgkQKY2I/AAAAAAAANlQ/XYUYo6ttb0Qwxqz6KzpI7GrVPj5FoQA1QCLcBGAsYHQ/w640-h92/Screenshot_74.png]]
+
+37. kemudian masuk Directory `/home/user` Kemudian buat file `info.php` dengan perintah `nano`
+
