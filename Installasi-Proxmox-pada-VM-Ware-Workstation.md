@@ -89,11 +89,15 @@ Proxmox ini memiliki banyak kelebihan, antara lain :
 
 [[https://1.bp.blogspot.com/-A1qB46a70n8/YSy5XMdL4aI/AAAAAAAANpI/E9pq-2pTXuk9Mg21hzUjK6QHLzc4QSHIwCLcBGAsYHQ/w478-h640/Screenshot_19.png]]
 
-19. 
+19. Lalu aktikan fitur `Virtualize Intel VT-x/EPT or AMD-V/RVI`.
 
 [[https://1.bp.blogspot.com/-r5839x_0Fc8/YSy5XnmeE3I/AAAAAAAANpQ/sFqAfw66ILEeBqPj1VmuSQszhKWbq08-gCLcBGAsYHQ/w640-h236/Screenshot_20.png]]
 
+20. Kemudian start VM yang sudah dibuat.
+
 [[https://1.bp.blogspot.com/-CwJYOkpuqUA/YSy5X4WsO1I/AAAAAAAANpU/rCF_-lKbatwxzg5D3_CS1hMppW1mCEwvwCLcBGAsYHQ/w640-h400/Screenshot_21.png]]
+
+21. Jika sudah masuk ke tampilan awal ketika penginstallan pilih `Install Proxmox VE`
 
 [[https://1.bp.blogspot.com/-mtqq-bQR6ZI/YSy5YOIvABI/AAAAAAAANpY/4S4dOW0lVWgYc4_xPZcDBBC7d626tN0xwCLcBGAsYHQ/w640-h400/Screenshot_22.png]]
 
