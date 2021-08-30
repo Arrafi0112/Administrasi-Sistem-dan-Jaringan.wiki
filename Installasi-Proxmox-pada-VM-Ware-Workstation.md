@@ -77,13 +77,19 @@ Proxmox ini memiliki banyak kelebihan, antara lain :
 
 [[https://1.bp.blogspot.com/-t54Q0kjKEeQ/YSy5Wl0TOFI/AAAAAAAANo8/94CNFEZl5Iog-wqC14j4an0dZCxdtnGxACLcBGAsYHQ/w640-h636/Screenshot_16.png]]
 
-16. 
+16. Beri nama untuk Virtual Disknya.
 
 [[https://1.bp.blogspot.com/-qhzV6o2xSCg/YSy5WrrZRjI/AAAAAAAANpA/ksCY21ewqiQatcXYgsEIfOWakLoFUufsgCLcBGAsYHQ/w636-h640/Screenshot_17.png]]
 
+17. Pada bagian ini klik `Finish`.
+
 [[https://1.bp.blogspot.com/-ozOgAydbL54/YSy5W0mAqVI/AAAAAAAANpE/Xl2pPflZwdEue0xejbit437FHs12ruXIACLcBGAsYHQ/w640-h640/Screenshot_18.png]]
 
+18. Jika sudah disetting, klik processor untuk mengatur lagi settingan dari virtualization engine.
+
 [[https://1.bp.blogspot.com/-A1qB46a70n8/YSy5XMdL4aI/AAAAAAAANpI/E9pq-2pTXuk9Mg21hzUjK6QHLzc4QSHIwCLcBGAsYHQ/w478-h640/Screenshot_19.png]]
+
+19. 
 
 [[https://1.bp.blogspot.com/-r5839x_0Fc8/YSy5XnmeE3I/AAAAAAAANpQ/sFqAfw66ILEeBqPj1VmuSQszhKWbq08-gCLcBGAsYHQ/w640-h236/Screenshot_20.png]]
 
