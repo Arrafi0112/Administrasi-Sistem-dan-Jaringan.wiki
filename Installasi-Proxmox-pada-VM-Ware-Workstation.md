@@ -17,7 +17,7 @@ Proxmox ini memiliki banyak kelebihan, antara lain :
 
 # Proses installasi
 
-1.
+1. Masuk ke aplikasi VM Ware
 
 [[https://1.bp.blogspot.com/-rXjIonMEwU8/YSy5UZMOH9I/AAAAAAAANok/PlfDupgRRHws1U1CvImWMeOqniZOVc73QCLcBGAsYHQ/w640-h380/Screenshot_1.png]]
 
