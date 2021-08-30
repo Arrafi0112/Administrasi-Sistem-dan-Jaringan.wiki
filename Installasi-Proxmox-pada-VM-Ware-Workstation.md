@@ -57,17 +57,27 @@ Proxmox ini memiliki banyak kelebihan, antara lain :
 
 [[https://1.bp.blogspot.com/-xcYRLhKlJIE/YSy5URjf3EI/AAAAAAAANog/GnzOoDTlBnEXGipsUMc04uQPweK8L4FzgCLcBGAsYHQ/w634-h640/Screenshot_11.png]]
 
-11. 
+11. Kemudian gunakan adapter `bridge networking`.
 
 [[https://1.bp.blogspot.com/-Z04oMhTyXbk/YSy5VYQp4QI/AAAAAAAANos/vZ4rG2kuUvAViYXi6q1RF8RPCJwkZJqLgCLcBGAsYHQ/w638-h640/Screenshot_12.png]]
 
+12. Pilih `LSI Logic` sebagai I/O Tipe controller.
+
 [[https://1.bp.blogspot.com/-lOHsf1KGF8k/YSy5VzxATlI/AAAAAAAANow/wrBNUbuwBdw7KthNe1n_Rbciw3JKUx5hACLcBGAsYHQ/w640-h638/Screenshot_13.png]]
+
+13. Kemudian untuk Virtual Disknya adalah `SCSI`.
 
 [[https://1.bp.blogspot.com/-A2KFYq5-Tqg/YSy5V2ecJXI/AAAAAAAANo0/73vdr7jM2DoPNF36M8gDwj7NNXKoXOHNwCLcBGAsYHQ/w634-h640/Screenshot_14.png]]
 
+14. Pilih untuk membuat virtual disk baru.
+
 [[https://1.bp.blogspot.com/-NnJ3Ab5pfYw/YSy5WFPO-fI/AAAAAAAANo4/NrGA3igJ0Zw4ZMOdmqJ9UHe1Rm-SjdbbwCLcBGAsYHQ/w632-h640/Screenshot_15.png]]
 
+15. Pilih `split virtual disk into multiple files` dan masukan maximum ukuran dari file.
+
 [[https://1.bp.blogspot.com/-t54Q0kjKEeQ/YSy5Wl0TOFI/AAAAAAAANo8/94CNFEZl5Iog-wqC14j4an0dZCxdtnGxACLcBGAsYHQ/w640-h636/Screenshot_16.png]]
+
+16. 
 
 [[https://1.bp.blogspot.com/-qhzV6o2xSCg/YSy5WrrZRjI/AAAAAAAANpA/ksCY21ewqiQatcXYgsEIfOWakLoFUufsgCLcBGAsYHQ/w636-h640/Screenshot_17.png]]
 
