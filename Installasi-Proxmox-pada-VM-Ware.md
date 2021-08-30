@@ -43,3 +43,36 @@ Proxmox ini memiliki banyak kelebihan, antara lain :
 
 [[https://1.bp.blogspot.com/-lOHsf1KGF8k/YSy5VzxATlI/AAAAAAAANow/wrBNUbuwBdw7KthNe1n_Rbciw3JKUx5hACLcBGAsYHQ/w640-h638/Screenshot_13.png]]
 
+[[https://1.bp.blogspot.com/-A2KFYq5-Tqg/YSy5V2ecJXI/AAAAAAAANo0/73vdr7jM2DoPNF36M8gDwj7NNXKoXOHNwCLcBGAsYHQ/w634-h640/Screenshot_14.png]]
+
+[[https://1.bp.blogspot.com/-NnJ3Ab5pfYw/YSy5WFPO-fI/AAAAAAAANo4/NrGA3igJ0Zw4ZMOdmqJ9UHe1Rm-SjdbbwCLcBGAsYHQ/w632-h640/Screenshot_15.png]]
+
+[[https://1.bp.blogspot.com/-t54Q0kjKEeQ/YSy5Wl0TOFI/AAAAAAAANo8/94CNFEZl5Iog-wqC14j4an0dZCxdtnGxACLcBGAsYHQ/w640-h636/Screenshot_16.png]]
+
+[[https://1.bp.blogspot.com/-qhzV6o2xSCg/YSy5WrrZRjI/AAAAAAAANpA/ksCY21ewqiQatcXYgsEIfOWakLoFUufsgCLcBGAsYHQ/w636-h640/Screenshot_17.png]]
+
+[[https://1.bp.blogspot.com/-ozOgAydbL54/YSy5W0mAqVI/AAAAAAAANpE/Xl2pPflZwdEue0xejbit437FHs12ruXIACLcBGAsYHQ/w640-h640/Screenshot_18.png]]
+
+[[https://1.bp.blogspot.com/-A1qB46a70n8/YSy5XMdL4aI/AAAAAAAANpI/E9pq-2pTXuk9Mg21hzUjK6QHLzc4QSHIwCLcBGAsYHQ/w478-h640/Screenshot_19.png]]
+
+[[https://1.bp.blogspot.com/-r5839x_0Fc8/YSy5XnmeE3I/AAAAAAAANpQ/sFqAfw66ILEeBqPj1VmuSQszhKWbq08-gCLcBGAsYHQ/w640-h236/Screenshot_20.png]]
+
+[[https://1.bp.blogspot.com/-CwJYOkpuqUA/YSy5X4WsO1I/AAAAAAAANpU/rCF_-lKbatwxzg5D3_CS1hMppW1mCEwvwCLcBGAsYHQ/w640-h400/Screenshot_21.png]]
+
+[[https://1.bp.blogspot.com/-mtqq-bQR6ZI/YSy5YOIvABI/AAAAAAAANpY/4S4dOW0lVWgYc4_xPZcDBBC7d626tN0xwCLcBGAsYHQ/w640-h400/Screenshot_22.png]]
+
+[[https://1.bp.blogspot.com/-qoN5F7VO4n4/YSy5YSw074I/AAAAAAAANpc/15l3vRBB1HAsX_evQYYOtee7oD1gmWB9wCLcBGAsYHQ/w640-h376/Screenshot_23.png]]
+
+[[https://1.bp.blogspot.com/-YY_GLY_QftI/YSy5YmuSzLI/AAAAAAAANpg/xd6OnruVXdgougHJgslwbZJcDVAw07G7ACLcBGAsYHQ/w640-h378/Screenshot_24.png]]
+
+[[https://1.bp.blogspot.com/-veBexzlFWIk/YSy5YzZ8MfI/AAAAAAAANpk/R2lTHSIQEGkVegZb3pvw2RperdHr69MqwCLcBGAsYHQ/w640-h378/Screenshot_25.png]]
+
+[[https://1.bp.blogspot.com/-qdWHRU3BlGg/YSy5ZKh40CI/AAAAAAAANpo/HsMqRBrNoAs8C9lOeWmqrIGH3SBV1SaUQCLcBGAsYHQ/w640-h380/Screenshot_26.png]]
+
+[[https://1.bp.blogspot.com/-cUc0gQQUV9Q/YSy5ZT-OwCI/AAAAAAAANps/R3TEhJTsxWMyqQXcSJdeioLzEkK04yNrwCLcBGAsYHQ/w640-h378/Screenshot_27.png]]
+
+[[https://1.bp.blogspot.com/-USBXh4aBd7I/YSy5ZoHDSxI/AAAAAAAANpw/jmngSalh9NsL_5XOrgMcCytz46jhGCA_ACLcBGAsYHQ/w640-h378/Screenshot_28.png]]
+
+[[https://1.bp.blogspot.com/-jZKyijSNm_o/YSy5Z1fKTNI/AAAAAAAANp0/QQt5qr1lgOg1XeNYfkYjO3pVBNKjELwagCLcBGAsYHQ/w640-h376/Screenshot_29.png]]
+
+[[https://1.bp.blogspot.com/-UuBfKU2inLY/YSy5bQwyG_I/AAAAAAAANqM/kszmRVA5MaQkHs-JTJUMfPIgzee8Jn0EACLcBGAsYHQ/w640-h378/Screenshot_34.png]]
