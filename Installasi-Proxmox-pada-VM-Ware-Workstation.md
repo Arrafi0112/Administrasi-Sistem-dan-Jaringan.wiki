@@ -1,3 +1,5 @@
+[[https://1.bp.blogspot.com/-tDJJCSPk3QU/YS5Sb7ZdYhI/AAAAAAAANuQ/XNf0JEBXLlsjvEizs42VZQneEqOkcjvuwCLcBGAsYHQ/w640-h240/proxmox-logo-png-2.png]]
+
 # Proxmox
 
 Proxmox VE adalah distribusi sistem operasi Linux dari Debian yang memfokuskan penggunaannya sebagai server platform virtualisasidengan antarmuka manajemen melalui web. Proxmox mendukung virtualisasi dengan Qemu-kvm yang berperan sebagai proses dari modul kernel Linux dan OpenVZ sebagai container. Sehingga memungkinkan beberapa instansi komputer logikal berada di satu komputer fisik.
