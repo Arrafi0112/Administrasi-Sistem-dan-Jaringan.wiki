@@ -97,22 +97,40 @@ Proxmox ini memiliki banyak kelebihan, antara lain :
 
 [[https://1.bp.blogspot.com/-CwJYOkpuqUA/YSy5X4WsO1I/AAAAAAAANpU/rCF_-lKbatwxzg5D3_CS1hMppW1mCEwvwCLcBGAsYHQ/w640-h400/Screenshot_21.png]]
 
-21. Jika sudah masuk ke tampilan awal ketika penginstallan pilih `Install Proxmox VE`
+21. Jika sudah masuk ke tampilan awal ketika penginstallan pilih `Install Proxmox VE`.
 
 [[https://1.bp.blogspot.com/-mtqq-bQR6ZI/YSy5YOIvABI/AAAAAAAANpY/4S4dOW0lVWgYc4_xPZcDBBC7d626tN0xwCLcBGAsYHQ/w640-h400/Screenshot_22.png]]
 
+22. Pada `EULA` scroll terlebih dahulu hingga bagian paling bawah kemudian klik agree.
+
 [[https://1.bp.blogspot.com/-qoN5F7VO4n4/YSy5YSw074I/AAAAAAAANpc/15l3vRBB1HAsX_evQYYOtee7oD1gmWB9wCLcBGAsYHQ/w640-h376/Screenshot_23.png]]
+
+23. Kemudian gunakan harddisk yang sudah dikonfigurasi sebelum melakukan penginstallan lalu klik ok.
 
 [[https://1.bp.blogspot.com/-YY_GLY_QftI/YSy5YmuSzLI/AAAAAAAANpg/xd6OnruVXdgougHJgslwbZJcDVAw07G7ACLcBGAsYHQ/w640-h378/Screenshot_24.png]]
 
+24. Untuk Country pilih indonesia dan pada Time Zone sesuai kan lokasi anda berada.
+
 [[https://1.bp.blogspot.com/-veBexzlFWIk/YSy5YzZ8MfI/AAAAAAAANpk/R2lTHSIQEGkVegZb3pvw2RperdHr69MqwCLcBGAsYHQ/w640-h378/Screenshot_25.png]]
+
+25. Masukan password dan email yang nantinya password ini digunakan untuk login pada user root.
 
 [[https://1.bp.blogspot.com/-qdWHRU3BlGg/YSy5ZKh40CI/AAAAAAAANpo/HsMqRBrNoAs8C9lOeWmqrIGH3SBV1SaUQCLcBGAsYHQ/w640-h380/Screenshot_26.png]]
 
+26. Masukan Hostname untuk Proxmoxnya dan pada IP Address harus sesuai kan dengan jaringan yang digunakan apabila tidak sama maka tidak dapat melakukan login pada browser proxmoxnya.
+
 [[https://1.bp.blogspot.com/-cUc0gQQUV9Q/YSy5ZT-OwCI/AAAAAAAANps/R3TEhJTsxWMyqQXcSJdeioLzEkK04yNrwCLcBGAsYHQ/w640-h378/Screenshot_27.png]]
+
+27. Cek lagi pada konfigurasinya sebelum penginstallan apabila ada yang berbeda maka lakukan perubahan sebelum penginstallan.
 
 [[https://1.bp.blogspot.com/-USBXh4aBd7I/YSy5ZoHDSxI/AAAAAAAANpw/jmngSalh9NsL_5XOrgMcCytz46jhGCA_ACLcBGAsYHQ/w640-h378/Screenshot_28.png]]
 
+28. Tunggu proses installasi hingga selesai dan jika sudah selesai vmnya akan secara otomatis melakukan reboot.
+
 [[https://1.bp.blogspot.com/-jZKyijSNm_o/YSy5Z1fKTNI/AAAAAAAANp0/QQt5qr1lgOg1XeNYfkYjO3pVBNKjELwagCLcBGAsYHQ/w640-h376/Screenshot_29.png]]
 
+29. Ini lah tampilan dari proxmox yang sudah diinstall.
+
 [[https://1.bp.blogspot.com/-UuBfKU2inLY/YSy5bQwyG_I/AAAAAAAANqM/kszmRVA5MaQkHs-JTJUMfPIgzee8Jn0EACLcBGAsYHQ/w640-h378/Screenshot_34.png]]
+
+Sekian terima kasih.
