@@ -80,4 +80,56 @@ Semua server rentan terhadap kehilangan data. Hal itu bisa terjadi karena adanya
 
 [[https://1.bp.blogspot.com/-FmPhYON09I4/YTJC-42GGQI/AAAAAAAAN0g/G3Wk6IQ64vwY5pL9n8rkQiH8lRT66D9MwCLcBGAsYHQ/w640-h464/Screenshot_93.png]]
 
-14. 
+14. gunakan spek dari memory dan swab sebesar 512 MB saja karena Proxmoxnya berbasis CLI.
+
+[[https://1.bp.blogspot.com/-V5lmFZExxZc/YTJC_JeasuI/AAAAAAAAN0k/-H6GnBK-fIw7rjJ-wUiagMtBS-YXYp8YwCLcBGAsYHQ/w640-h464/Screenshot_94.png]]
+
+15. Selanjutnya masukan IP Address untuk VPS yang akan dibuat dan pastikan jika IP Addressnya masih 1 jaringan dengan network yang digunakan.
+
+[[https://1.bp.blogspot.com/-uEU0peScTBM/YTJC_dvxPqI/AAAAAAAAN0o/ZjZE70Mo4A8jONC29Hclda3hgdBR0w7YwCLcBGAsYHQ/w640-h468/Screenshot_95.png]]
+
+16. Masukan DNS Domain dan DNS Server untuk VPS yang dibuat.
+
+[[https://1.bp.blogspot.com/-xuA8Rz5L0X4/YTJC_mjKrVI/AAAAAAAAN0s/n3B7UafJ9nwQRgu16Vc5KRCpKoD0Mz5wACLcBGAsYHQ/w640-h462/Screenshot_96.png]]
+
+17. Jika sudah dikonfigurasi klik finish untuk membuat CT.
+
+[[https://1.bp.blogspot.com/-LHYe_NO32f4/YTJDAJE_bAI/AAAAAAAAN0w/Qp63HSVcC3w1mqk4AHHYpYbPb5lDAq1BACLcBGAsYHQ/w640-h470/Screenshot_97.png]]
+
+18 Tunggu proses selesai hingga ada tulisan `TASK OK`.
+
+[[https://1.bp.blogspot.com/-XSXFGpjtI_8/YTJDAWxfgiI/AAAAAAAAN04/C2f6-ngINHQhtP5tPLkS6dhhVtZLYTEPQCLcBGAsYHQ/w640-h398/Screenshot_99.png]]
+
+19. Jika sudah diinstall VPSnya, jalan kan VPSnya dengan klik kanan lalu klim start.
+
+[[https://1.bp.blogspot.com/-7GxDtQozgeI/YTJCl_X2IlI/AAAAAAAANuc/b6_G3jY2fnkgU_gyrfrpURoa_fqc09i1QCLcBGAsYHQ/w640-h380/Screenshot_101.png]]
+
+20. Untuk masuk ke console Proxmoxnya, double klik di bagian VPS yang tadi sudah dibuat.
+
+[[https://1.bp.blogspot.com/-BuAki3-1NqQ/YTJCmDmYDSI/AAAAAAAANuk/cjOhbp_AFWgY_fiKMW74TBz8InuDXwudACLcBGAsYHQ/w640-h324/Screenshot_102.png]]
+
+21. Kemudian login menggunakan user root.
+
+[[https://1.bp.blogspot.com/-rrDGCpRSAOw/YTJCm2yCgZI/AAAAAAAANuo/TRwhGnRaYuQ_Frm3fgT7aF3w7KIaRLYkACLcBGAsYHQ/w640-h382/Screenshot_103.png]]
+
+Konfigurasi VPS pada proxmox sudah selesai kemudian lakukan pengujian apakah konfigurasi berhasil atau tidak.
+
+# Pengujian
+
+1. Update terlebih dahulu repository yang ada pada container ini.
+
+> apt update
+
+[[https://1.bp.blogspot.com/-D1I86pDEjRE/YTJCmx2jrnI/AAAAAAAANus/HJic0ESCA7oQZe6645tFAv-ctd9Dk46DwCLcBGAsYHQ/w640-h64/Screenshot_104.png]]
+
+2. Selanjutnya install apache2 dan juga ssh.
+
+> apt install apache2 ssh -y
+
+[[https://1.bp.blogspot.com/-L-8-J2udwN0/YTJCnrVZrCI/AAAAAAAANu0/ME6nXQn0BugGV4THIVnOta3FtAHs0b0-gCLcBGAsYHQ/w640-h100/Screenshot_106.png]]
+
+3. Kemudian langsung saja tes ke browser, bisa dilihat pada gambar dibawah jika konfigurasi VPS pada prxomox berhasil diinstall.
+
+[[https://1.bp.blogspot.com/-fC5f-yVv3Vc/YTJCoSIqKrI/AAAAAAAANvA/_49LqIs9f7oBO72f2bmgPmHuef8Nx_e3wCLcBGAsYHQ/w640-h380/Screenshot_109.png]]
+
+sekian terima kasih
