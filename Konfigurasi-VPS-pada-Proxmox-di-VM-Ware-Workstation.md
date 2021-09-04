@@ -47,3 +47,37 @@ Semua server rentan terhadap kehilangan data. Hal itu bisa terjadi karena adanya
 5. Klik `ok` saja pada bagian ini.
 
 [[https://1.bp.blogspot.com/-He6o-d7QlEQ/YSy5b_9ttpI/AAAAAAAANqU/GJ29tCae8J0hYvZ36Sn3CV2HVPgeK0_NACLcBGAsYHQ/w640-h134/Screenshot_36.png]]
+
+6. Masuk ke menu pve > local > CT template kemudian klik templates.
+
+[[https://1.bp.blogspot.com/-NCHpXpGeJC0/YTJC8WJQTGI/AAAAAAAANz4/eMrQAhF-5QYQYpwDEUp5t2iOxewa3YV3gCLcBGAsYHQ/w640-h364/Screenshot_83.png]]
+
+7. Cari Debian10 standard, jika sudah download terlebih dahulu templatenya.
+
+[[https://1.bp.blogspot.com/-jA11fIE2LbM/YTJC81l4jkI/AAAAAAAAN0A/YogmMkpKDdAqKpZgm-cV0NBxCMXzzLIzQCLcBGAsYHQ/w640-h430/Screenshot_84.png]]
+
+8. Tunggu proses download template hingga muncul tulisan `TASK OK` yang artinya template sudah berhasil di download.
+
+[[https://1.bp.blogspot.com/-m50Tgl5vNCY/YTJC9CDtsbI/AAAAAAAAN0E/JZEf1HOSAB4zuXwKPqDMfQ1lCvYvORcEQCLcBGAsYHQ/w640-h398/Screenshot_86.png]]
+
+9. Kemudian buat Container baru dengan mengklik `create CT`.
+
+[[https://1.bp.blogspot.com/-NVXLyVsnv8I/YTJC9q0yIQI/AAAAAAAAN0I/mD5hkURi58kkYtWZZY9ESrr_Cc8Wh6A9QCLcBGAsYHQ/w640-h346/Screenshot_88.png]]
+
+10. Masukan hostname untuk container barunya dan jangan lupa untuk membuat passwordnya juga.
+
+[[https://1.bp.blogspot.com/-42rWq6DmtIg/YTJC935xzKI/AAAAAAAAN0Q/TsqqHHPzR9IuKf8dog0ikRKml3S0aC15QCLcBGAsYHQ/w640-h462/Screenshot_89.png]]
+
+11. Pada bagian template gunakan template yang tadi sudah di download yaitu `debian 10`.
+
+[[https://1.bp.blogspot.com/-CJY6pxmH4us/YTJC-CrhL8I/AAAAAAAAN0U/rTGY30drA6ErdDlIgWRCgAgI3N0t3I98gCLcBGAsYHQ/w640-h466/Screenshot_90.png]]
+
+12. Kemudian ubah ukuran `root disk` sesuai dengan yang dibutuhkan.
+
+[[https://1.bp.blogspot.com/-fEfBVf3Ej1U/YTJC-SpY0SI/AAAAAAAAN0Y/QqnjwPbSmc4cH36Quk-O2EA_CVXE5y2ngCLcBGAsYHQ/w640-h468/Screenshot_91.png]]
+
+13. gunakan corenya hanya 1 saja.
+
+[[https://1.bp.blogspot.com/-FmPhYON09I4/YTJC-42GGQI/AAAAAAAAN0g/G3Wk6IQ64vwY5pL9n8rkQiH8lRT66D9MwCLcBGAsYHQ/w640-h464/Screenshot_93.png]]
+
+14. 
