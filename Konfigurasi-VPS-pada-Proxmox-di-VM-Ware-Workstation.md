@@ -27,3 +27,23 @@ Pada proses pengembangan website, terkadang Anda harus melakukan pengetesan yang
 Semua server rentan terhadap kehilangan data. Hal itu bisa terjadi karena adanya kesalahan konfigurasi bahkan pembobolan oleh orang yang tidak bertanggung jawab. Tujuan ditambahkannya backup server adalah untuk menyimpan data terakhir server secara up-to-date Sehingga ketika terjadi masalah yang tidak diinginkan pada server utama, akan ada backup server yang bisa di-restore sewaktu-waktu.
 
 # Konfigurasi
+
+1.Jalankan VM Ware Workstation kemudian jalankan virtual machine Proxmoxnya.
+
+[[https://1.bp.blogspot.com/-g-g_Xp1Vu7o/YSy5ah1oA7I/AAAAAAAANp8/f1qas97CnNU01-tPzCDV52xBNuXDgl8VgCLcBGAsYHQ/w640-h380/Screenshot_30.png]]
+
+2. Kemudian buka browser pada device client kemudian masukan`https://` diikuti dengan ip address dari Proxmoxnya dan juga port defaultnya yaitu `8006`. Jika sudah muncul tampilan `your connection is not private` maka pilih advanced.
+
+[[https://1.bp.blogspot.com/-ABrm2hss1l8/YSy5axlJegI/AAAAAAAANqE/wtsk8c96agQzQGItC8mrNFRXa8REIOFkwCLcBGAsYHQ/w640-h378/Screenshot_32.png]]
+
+3. Klik `Processed to 192.168.43.140 (unsafe)` untuk masuk ke web proxmox.
+
+[[https://1.bp.blogspot.com/-r_voiFhJdQA/YSy5bPdAgQI/AAAAAAAANqI/kaPK4tN8eJQsyWnps96v06MUgRtGlvWZwCLcBGAsYHQ/w640-h378/Screenshot_33.png]]
+
+4. Login menggunakan user root beserta password yang sudah dikonfigurasi.
+
+[[https://1.bp.blogspot.com/-GIkpZH1cWaU/YSy5bljiszI/AAAAAAAANqQ/xHMp2eZmzeIidza_fFWczowghCiXXyhfACLcBGAsYHQ/w640-h314/Screenshot_35.png]]
+
+5. Klik `ok` saja pada bagian ini.
+
+[[https://1.bp.blogspot.com/-He6o-d7QlEQ/YSy5b_9ttpI/AAAAAAAANqU/GJ29tCae8J0hYvZ36Sn3CV2HVPgeK0_NACLcBGAsYHQ/w640-h134/Screenshot_36.png]]
