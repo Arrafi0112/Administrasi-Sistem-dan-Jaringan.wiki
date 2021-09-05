@@ -217,17 +217,33 @@
 
 [[https://1.bp.blogspot.com/-zjvfBZ5xjIA/YTJC29S7S7I/AAAAAAAANyg/yvrykyjxuycavXM5fIxbTwjZIXB6oioNwCLcBGAsYHQ/w640-h114/Screenshot_165.png]]
 
+9. Jika tidak dapat menginstall ajentinya, maka terlebih dahulu menginstall tools `pyhton-pill`.
 
+> apt-get install python python-support python-lxml python-gevent openssl python-gevent-socketio python-psutil python-reconfigure python-daemon python-passlib python-requests python-dbus apt-show-versions python-catcher python-exconsole python-ldap python-pil
 
 [[https://1.bp.blogspot.com/-OSkmaUKeuUI/YTJC3M60okI/AAAAAAAANyk/oPDxwDP-GusqMY_cS3eChonyAiStzmEggCLcBGAsYHQ/w640-h156/Screenshot_166.png]]
 
+10. Kemudian `wget` lagi dengan versi ajenti yang lain.
+
+> http://realrepo.ajenti.org:8888/ng/debian/pool/main/a/ajenti/ajenti_1.2.23.13_all.deb
+
 [[https://1.bp.blogspot.com/-pzSziZSXru8/YTJC3KFtXUI/AAAAAAAANyo/44BcoRprRYAO7vwNzASD4binbLnxXQPrgCLcBGAsYHQ/w640-h86/Screenshot_167.png]]
+
+11. Lakukan konfigurasi `dpkg` pada `pyhton-imaging`, selanjutnya ada info kalau ajenti bisa diakses. 
+
+> dpkg --ignore-depends=python-imaging -i ajenti_1.2.23.13_all.deb
 
 [[https://1.bp.blogspot.com/-XqjbBQ9O3eA/YTJC3kDMm-I/AAAAAAAANys/9qwxGwwAo0c7mqyCB4OxrrqIsBiuzKtmgCLcBGAsYHQ/w640-h478/Screenshot_168.png]]
 
+12. Buka browser pada OS client kemudian masukan IP dari Debiannya kemudian ada peringatan tentang resiko terhadap keamanan, ini klik advanced.
+
 [[https://1.bp.blogspot.com/-4EjkJ284rVw/YTJC34C-PII/AAAAAAAANy0/qZaO4YKffik-pwZeF_LPeioX0Pyem5EFwCLcBGAsYHQ/w640-h382/Screenshot_169.png]]
 
+13. Kemudian klik `processed to (ip address) (unsafe)`.
+
 [[https://1.bp.blogspot.com/-9rdSomk7WWc/YTJC39_bd2I/AAAAAAAANyw/MBZttpAKnbwXRP1ekQf6suxc-TQmPIK7gCLcBGAsYHQ/w640-h218/Screenshot_170.png]] 
+
+14. Lalu login menggunakan username `root` dan password `admin`. bisa dilihat jika ajenti berhasil di install.
 
 [[https://1.bp.blogspot.com/-vLy-NOseqLc/YTJC4VQwdDI/AAAAAAAANy4/r4u-hjTqk1MnIwSoAF62JtqWHtMn_ufTACLcBGAsYHQ/w640-h554/Screenshot_171.png]]
 
