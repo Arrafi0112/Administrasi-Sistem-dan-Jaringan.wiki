@@ -82,5 +82,34 @@
 
 [[https://1.bp.blogspot.com/-a_d_RFVklMs/YTJCvUom8HI/AAAAAAAANws/Yn3sc_LPcf4HYrREtTQgB8QlS3G0O4sHQCLcBGAsYHQ/w640-h470/Screenshot_136.png]]
 
-16. 
+16. Selanjutnya masukan DNS Domain dan DNS Server disetip Container yang sudah dibuat.
 
+**Samba Server**
+
+[[https://1.bp.blogspot.com/-t2nY9k5C44s/YTJCqo5bqYI/AAAAAAAANvg/ak3RSUVLKJIvSWPVcQnMSOi0aXohUAnCgCLcBGAsYHQ/w640-h462/Screenshot_117.png]]
+
+**Ajenti**
+
+[[https://1.bp.blogspot.com/-AWyoB74gCJA/YTJCtAe4udI/AAAAAAAANwI/DTbwztLiEtQKAgunwfxeOgEXBjPPai9SgCLcBGAsYHQ/w640-h468/Screenshot_127.png]]
+
+**DNS**
+
+[[https://1.bp.blogspot.com/-nYDz9xt94Uw/YTJCvyMsDHI/AAAAAAAANw0/E9yenCI3wXcYrg8QN4Q6uKHIy9AdBlOBACLcBGAsYHQ/w640-h466/Screenshot_137.png]]
+
+17. Jika sudah dikonfigurasi klik finish untuk membuat CT.
+
+**Samba Server**
+
+[[https://1.bp.blogspot.com/-uiALv1kBMSI/YTJCq6r-wBI/AAAAAAAANvk/PrD_Sw8rvBcUfRHAoQCa1Wkj7bE3MTfaACLcBGAsYHQ/w640-h468/Screenshot_118.png]]
+
+**Ajenti**
+
+[[https://1.bp.blogspot.com/-Tw9N0lau374/YTJCtnSxfJI/AAAAAAAANwM/msTCzxKz6pUtVSBIFGXA6McDD6BWq1HgQCLcBGAsYHQ/w640-h462/Screenshot_128.png]]
+
+**DNS**
+
+[[https://1.bp.blogspot.com/-uJJwRJpyVVY/YTJCv9tpr5I/AAAAAAAANww/7JdMM40AelkEmpkaqUcyFrUrIMcytpxcwCLcBGAsYHQ/w640-h466/Screenshot_138.png]]
+
+18 Tunggu proses selesai hingga ada tulisan `TASK OK`.
+
+[[https://1.bp.blogspot.com/-XSXFGpjtI_8/YTJDAWxfgiI/AAAAAAAAN04/C2f6-ngINHQhtP5tPLkS6dhhVtZLYTEPQCLcBGAsYHQ/w640-h398/Screenshot_99.png]]
