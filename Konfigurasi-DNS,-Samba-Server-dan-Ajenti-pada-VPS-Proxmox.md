@@ -247,3 +247,81 @@
 
 [[https://1.bp.blogspot.com/-vLy-NOseqLc/YTJC4VQwdDI/AAAAAAAANy4/r4u-hjTqk1MnIwSoAF62JtqWHtMn_ufTACLcBGAsYHQ/w640-h554/Screenshot_171.png]]
 
+* Konfiguras DNS 
+
+1. Start dan masuk ke console pada CT yang akan dikonfigurasi DNS Sever.
+
+[[https://1.bp.blogspot.com/-FQlja1SzjHw/YTJC4_qr9JI/AAAAAAAANzA/SMzBYEFpsCkEkWd1LhJfsTs-Pw9m3-UJwCLcBGAsYHQ/w640-h312/Screenshot_172.png]]
+
+2. Masuk menggunakan user root.
+
+[[https://1.bp.blogspot.com/-A2UY7EXGRJU/YTJC098nkOI/AAAAAAAANyE/zgXNVT12NbQasqXtBXZqptM4aifshrH4wCLcBGAsYHQ/w640-h224/Screenshot_158.png]]
+
+3. Kemudian lakukan update pada repositorynya.
+
+> apt update
+
+[[https://1.bp.blogspot.com/-1lgsRnU4_iA/YTJC1POM18I/AAAAAAAANyI/kpYtaGyroAwOqClspIzJaMpYCDmK9mswgCLcBGAsYHQ/w640-h66/Screenshot_159.png]]
+
+4. Lakukan penginstallan pada `bind9` `dnsutils` dan juga `net-tools`.
+
+> apt-get install bind9 net-tools dnsutils
+
+[[https://1.bp.blogspot.com/-l8QhIy5bJgA/YTJC5pQdtUI/AAAAAAAANzI/8XVEff02d0Y0oIci1Li-SpMKxgYIwaq5QCLcBGAsYHQ/w640-h242/Screenshot_175.png]]
+
+5. Masuk ke directory `/etc/bind` lalu konfigurasi pada `named.conf.local`.
+
+[[https://1.bp.blogspot.com/-5RGIwHh-WEM/YTJC5rN_0TI/AAAAAAAANzM/ZUQXrvAX96wIXctqDTr_VVcS9qnPd5uVACLcBGAsYHQ/w640-h68/Screenshot_176.png]]
+
+6. Kemudian tambahkan DNS dan IP Address untuk dnsnya.
+
+> zone "humsnenek.com"
+<br>type master;
+<br>file "/etc/bind/humsnenek";
+<br>};
+<br>zone "43.168.192.in-addr.arpa"{
+<br>type master;
+<br>file "/etc/bind/ip";
+<br>};
+
+[[https://1.bp.blogspot.com/-uJ_uB6sQdOQ/YTJC5-iuJ_I/AAAAAAAANzQ/m2aMdc1gMbkzmm7NwtAI1E7o66pG1oufgCLcBGAsYHQ/w640-h294/Screenshot_177.png]]
+
+7. Copy file dari bind untuk dijadikan konfigurasi DNSnya.
+
+> cp db.local humsnenek
+
+> cp db.127 ip
+
+[[https://1.bp.blogspot.com/-HBuHiaGLM6M/YTJC6WlClbI/AAAAAAAANzU/lKLH9CXTXrgc8jv44eTfM5QkCZ8bnTQ4QCLcBGAsYHQ/w640-h54/Screenshot_178.png]]
+
+8. Lakukan konfigurasi seperti pada gambar dibawah pada kedua file yang sudah di copy tadi.
+
+[[https://1.bp.blogspot.com/-9D4xA9m02vI/YTJC6cjTG3I/AAAAAAAANzY/TE5h-IHjQgAKMxQkVhsUp-SEJB6qn1_HgCLcBGAsYHQ/w640-h288/Screenshot_179.png]]
+
+[[https://1.bp.blogspot.com/-f17bnHh2Y-A/YTJC6lgbTGI/AAAAAAAANzc/KlMHkwFllogxzOp0qf72TPlejoksLAc_QCLcBGAsYHQ/w640-h312/Screenshot_180.png]]
+
+9. Masuk ke konfigurasi `named.conf.options` dan hapus `\` pada forwarder dan gunakan ip address `google.com` untuk forwardernya.
+
+[[https://1.bp.blogspot.com/-4i1Wo0FzZoE/YTJC7KNhWuI/AAAAAAAANzg/fe_0AkLddGcgyu_4KjrWvlB-Uxv2kMKxACLcBGAsYHQ/w640-h266/Screenshot_181.png]]
+
+10. Pada `/etc/`resolv.conf` tambahkan ip address untuk dnsnya.
+
+[[https://1.bp.blogspot.com/-CDMl2Rpg17o/YTJC7RnoPxI/AAAAAAAANzk/WUnwc9lp7KsurvCxxhFituJR_UrsscKRACLcBGAsYHQ/w640-h148/Screenshot_182.png]]
+
+11. Uji coba dns tadi yang sudah dibuat dengan perintah `nslookup`
+
+[[https://1.bp.blogspot.com/-STxovLRDt5o/YTJC7SvCOUI/AAAAAAAANzo/64jkIgu1nO8uTaStdY2tQSrw1pM0AcLdACLcBGAsYHQ/w640-h164/Screenshot_183.png]]
+
+12. Lalu ping pada ip address dnsnya.
+
+[[https://1.bp.blogspot.com/-D42X7CUE_MY/YTJC7hm29PI/AAAAAAAANzs/JQ5m0PWXrMsnfJeXfkzQbh5hqZ5AXIqyQCLcBGAsYHQ/w640-h260/Screenshot_184.png]]
+
+13. Selanjutnya uji lagi dengan perintah `dig` pada dnsnya
+
+[[https://1.bp.blogspot.com/-LtzshXb9SiA/YTJC8GpXatI/AAAAAAAANzw/BQ0Xi0KIDHY4x3oJ3fwnyYSohQS5F64IACLcBGAsYHQ/w640-h216/Screenshot_185.png]]
+
+14. Pada OS Client lakukan ping terhadap IP DNS dan pastikan jika Client sudah satu network dengan DNS.
+
+[[https://1.bp.blogspot.com/-Dld4U1m5_dY/YTJC8B0OHgI/AAAAAAAANz0/t1EO3ObFss0m-66Kz_sYEyg9zLC3HMUAwCLcBGAsYHQ/w640-h190/Screenshot_186.png]]
+
+Sekian Terimakasih
