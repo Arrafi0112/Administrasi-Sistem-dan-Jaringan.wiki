@@ -116,25 +116,108 @@
 
 # Konfigurasi Samba Server
 
+1. Start dan masuk ke console pada CT yang akan dikonfigurasi samba server.
+
+[[https://1.bp.blogspot.com/-AMkwLdfYvXs/YTJCyEEs3cI/AAAAAAAANxY/HsfDXoFgsjE5Js7yGAizzTxcavc52dksQCLcBGAsYHQ/w640-h240/Screenshot_147.png]]
+
+2. Masuk menggunakan User root.
+
+[[https://1.bp.blogspot.com/-W_LOqdv221E/YTJCygh9O_I/AAAAAAAANxc/ZbOc9OrerUA5DL92XmetNKhlZ7lh4tBBwCLcBGAsYHQ/w640-h162/Screenshot_148.png]]
+
+3. Lakukan update pada repositorynya.
+
+> apt update
+
+[[https://1.bp.blogspot.com/-U1MqF7aYXGM/YTJCy7p32BI/AAAAAAAANxg/9LQLyzv1VtMI4ZqrtrZcHgMGYfL8jBCwgCLcBGAsYHQ/w640-h62/Screenshot_149.png]]
+
+4. Selanjutnya lakukan penginstallan samba server.
+
+> apt-get install samba -y
+
+[[https://1.bp.blogspot.com/-pUvc3OkXf78/YTJCy1jF59I/AAAAAAAANxk/lcm6cEVacWExIPSu2kEM8PPALg5-tgk3wCLcBGAsYHQ/w640-h216/Screenshot_150.png]]
+
+5. Karena samba server memerlukan DHCP Server maka jika belum mengkonfigurasi DHCP Server maka klik `yes`.
+
+[[https://1.bp.blogspot.com/-VL4O3J8wRW0/YTJCzbPgT1I/AAAAAAAANxo/NJ_dJGJUJ_QTnPhncpCG49CNB7G9ntEbgCLcBGAsYHQ/w640-h354/Screenshot_151.png]]
+
+6. Buat directory untuk samba servernya pada `/home` kemudian jangan lupa konfigurasi permission `777`.
+
+> cd /home
+
+> mkdir sambaserver
+
+> chmod 777 sambaserver
+
+[[https://1.bp.blogspot.com/-8SQLPmIu56E/YTJCzQdAISI/AAAAAAAANxs/ozh5_EXe09ENIliDmUb0CkFbjCSq9pvIACLcBGAsYHQ/w640-h86/Screenshot_152.png]]
+
+7. Lalu masuk ke konfigurasi samba di `/etc/samba/smb.conf`.
+
+[[https://1.bp.blogspot.com/-L3CamCnO_0U/YTJCzpDvDNI/AAAAAAAANxw/rwJ1-0sdl4gp0nVSjWluFaQRa_OAhUTxgCLcBGAsYHQ/w640-h46/Screenshot_153.png]]
+
+8. Kemudian tambahkan konfigurasi berikut.
+
+> [sambaserver]
+<br> path = /home/sambaserver
+<br> security = user
+<br> validuser = humsnenek
+<br> browseable = yes
+<br> writeable = yes
+<br> guest ok = no
+<br> read only = no
+
+[[https://1.bp.blogspot.com/-1v74buWr4BQ/YTJCz07JhNI/AAAAAAAANx0/7tL75qeDSlc_vo8NogiR-NKxBf_zof6OQCLcBGAsYHQ/w640-h282/Screenshot_154.png]]
+
+9. Kemudian tambahkan user menggunaka `useradd` dan juga password untuk user tersebut dengan `passwd`
+
+[[https://1.bp.blogspot.com/-IxR5spTZmT0/YTJC0PaoNWI/AAAAAAAANx4/GvHP4AdDpC0syS3cBHRVFeqmAWB-u8KxQCLcBGAsYHQ/w640-h266/Screenshot_155.png]]
+
+10. Kemudian uji coba dengan memasukan `wins+r` kemudian masukan `\\(ip address)`
+
+[[https://1.bp.blogspot.com/-MqH1EXIIoiA/YTJC0dlkLVI/AAAAAAAANx8/fgg8FmjYlfwldB5olJj9ODbUyiRqPANzgCLcBGAsYHQ/w640-h482/Screenshot_156.png]]
+
 # Konfigurasi Ajenti
+
+1. Start dan masuk ke console pada CT yang akan dikonfigurasi ajenti.
 
 [[https://1.bp.blogspot.com/-kU4gEujKZAA/YTJC07c02II/AAAAAAAANyA/7q_wTqWkPlsz6h1M0KKBLiXOW-412GIOACLcBGAsYHQ/w640-h348/Screenshot_157.png]]
 
+2. Masuk menggunakan user root.
+
 [[https://1.bp.blogspot.com/-A2UY7EXGRJU/YTJC098nkOI/AAAAAAAANyE/zgXNVT12NbQasqXtBXZqptM4aifshrH4wCLcBGAsYHQ/w640-h224/Screenshot_158.png]]
+
+3. Kemudian lakukan update pada repositorynya.
+
+> apt update
 
 [[https://1.bp.blogspot.com/-1lgsRnU4_iA/YTJC1POM18I/AAAAAAAANyI/kpYtaGyroAwOqClspIzJaMpYCDmK9mswgCLcBGAsYHQ/w640-h66/Screenshot_159.png]]
 
-[[https://1.bp.blogspot.com/-ww6_kRPuKlQ/YTJC1YY3WCI/AAAAAAAANyM/U7B5CHCfY9QSxZxyujiA_2nyNwa1HqQ3wCLcBGAsYHQ/w640-h230/Screenshot_160.png]]
+4. sebelum menginstall ajenti install terlebih dahulu `apt-transport-https`.
 
 [[https://1.bp.blogspot.com/-uVhKGV-1ohY/YTJC1vRgucI/AAAAAAAANyQ/yJ4QvTmcbXMauqJgHKkyH3b9J4VUUwq7QCLcBGAsYHQ/w640-h134/Screenshot_161.png]]
 
+5. Install juga `GNUPG`.
+
 [[https://1.bp.blogspot.com/-U5Syth5HUMg/YTJC2NZzQiI/AAAAAAAANyU/pNZuYkbGGgc9EahGxvWYbqf75-Jt_fezgCLcBGAsYHQ/w640-h172/Screenshot_162.png]]
+
+6. Kemudian ambil kunci untuk repo ajentinya dengan perintah `wget`.
+
+> wget http://repo.ajenti.org/debian/key -O- | apt-key add -
 
 [[https://1.bp.blogspot.com/-oNJTSodOGPI/YTJC2LkLLEI/AAAAAAAANyY/Nfd0M6prd50280KnE37sYXjCzzFL3JpHQCLcBGAsYHQ/w640-h154/Screenshot_163.png]]
 
+7. Masukan repo ajentinya ke `/etc/sources.list`.
+
+> echo "deb http://repo.ajenti.org/debian main main debian"| tee -a /etc/apt/sources.list
+
 [[https://1.bp.blogspot.com/-F3ZXcEAKAaY/YTJC2COvO3I/AAAAAAAANyc/ymf7KdvDM7ssvLMx95uz8o8BqYjvjSZ5gCLcBGAsYHQ/w640-h22/Screenshot_164.png]]
 
+8. Lakukan update lagi pada reponya kemudian install ajentinya.
+
+> apt update
+
 [[https://1.bp.blogspot.com/-zjvfBZ5xjIA/YTJC29S7S7I/AAAAAAAANyg/yvrykyjxuycavXM5fIxbTwjZIXB6oioNwCLcBGAsYHQ/w640-h114/Screenshot_165.png]]
+
+
 
 [[https://1.bp.blogspot.com/-OSkmaUKeuUI/YTJC3M60okI/AAAAAAAANyk/oPDxwDP-GusqMY_cS3eChonyAiStzmEggCLcBGAsYHQ/w640-h156/Screenshot_166.png]]
 
