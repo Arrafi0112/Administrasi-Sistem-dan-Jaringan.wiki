@@ -113,3 +113,38 @@
 18 Tunggu proses selesai hingga ada tulisan `TASK OK`.
 
 [[https://1.bp.blogspot.com/-XSXFGpjtI_8/YTJDAWxfgiI/AAAAAAAAN04/C2f6-ngINHQhtP5tPLkS6dhhVtZLYTEPQCLcBGAsYHQ/w640-h398/Screenshot_99.png]]
+
+# Konfigurasi Samba Server
+
+# Konfigurasi Ajenti
+
+[[https://1.bp.blogspot.com/-kU4gEujKZAA/YTJC07c02II/AAAAAAAANyA/7q_wTqWkPlsz6h1M0KKBLiXOW-412GIOACLcBGAsYHQ/w640-h348/Screenshot_157.png]]
+
+[[https://1.bp.blogspot.com/-A2UY7EXGRJU/YTJC098nkOI/AAAAAAAANyE/zgXNVT12NbQasqXtBXZqptM4aifshrH4wCLcBGAsYHQ/w640-h224/Screenshot_158.png]]
+
+[[https://1.bp.blogspot.com/-1lgsRnU4_iA/YTJC1POM18I/AAAAAAAANyI/kpYtaGyroAwOqClspIzJaMpYCDmK9mswgCLcBGAsYHQ/w640-h66/Screenshot_159.png]]
+
+[[https://1.bp.blogspot.com/-ww6_kRPuKlQ/YTJC1YY3WCI/AAAAAAAANyM/U7B5CHCfY9QSxZxyujiA_2nyNwa1HqQ3wCLcBGAsYHQ/w640-h230/Screenshot_160.png]]
+
+[[https://1.bp.blogspot.com/-uVhKGV-1ohY/YTJC1vRgucI/AAAAAAAANyQ/yJ4QvTmcbXMauqJgHKkyH3b9J4VUUwq7QCLcBGAsYHQ/w640-h134/Screenshot_161.png]]
+
+[[https://1.bp.blogspot.com/-U5Syth5HUMg/YTJC2NZzQiI/AAAAAAAANyU/pNZuYkbGGgc9EahGxvWYbqf75-Jt_fezgCLcBGAsYHQ/w640-h172/Screenshot_162.png]]
+
+[[https://1.bp.blogspot.com/-oNJTSodOGPI/YTJC2LkLLEI/AAAAAAAANyY/Nfd0M6prd50280KnE37sYXjCzzFL3JpHQCLcBGAsYHQ/w640-h154/Screenshot_163.png]]
+
+[[https://1.bp.blogspot.com/-F3ZXcEAKAaY/YTJC2COvO3I/AAAAAAAANyc/ymf7KdvDM7ssvLMx95uz8o8BqYjvjSZ5gCLcBGAsYHQ/w640-h22/Screenshot_164.png]]
+
+[[https://1.bp.blogspot.com/-zjvfBZ5xjIA/YTJC29S7S7I/AAAAAAAANyg/yvrykyjxuycavXM5fIxbTwjZIXB6oioNwCLcBGAsYHQ/w640-h114/Screenshot_165.png]]
+
+[[https://1.bp.blogspot.com/-OSkmaUKeuUI/YTJC3M60okI/AAAAAAAANyk/oPDxwDP-GusqMY_cS3eChonyAiStzmEggCLcBGAsYHQ/w640-h156/Screenshot_166.png]]
+
+[[https://1.bp.blogspot.com/-pzSziZSXru8/YTJC3KFtXUI/AAAAAAAANyo/44BcoRprRYAO7vwNzASD4binbLnxXQPrgCLcBGAsYHQ/w640-h86/Screenshot_167.png]]
+
+[[https://1.bp.blogspot.com/-XqjbBQ9O3eA/YTJC3kDMm-I/AAAAAAAANys/9qwxGwwAo0c7mqyCB4OxrrqIsBiuzKtmgCLcBGAsYHQ/w640-h478/Screenshot_168.png]]
+
+[[https://1.bp.blogspot.com/-4EjkJ284rVw/YTJC34C-PII/AAAAAAAANy0/qZaO4YKffik-pwZeF_LPeioX0Pyem5EFwCLcBGAsYHQ/w640-h382/Screenshot_169.png]]
+
+[[https://1.bp.blogspot.com/-9rdSomk7WWc/YTJC39_bd2I/AAAAAAAANyw/MBZttpAKnbwXRP1ekQf6suxc-TQmPIK7gCLcBGAsYHQ/w640-h218/Screenshot_170.png]] 
+
+[[https://1.bp.blogspot.com/-vLy-NOseqLc/YTJC4VQwdDI/AAAAAAAANy4/r4u-hjTqk1MnIwSoAF62JtqWHtMn_ufTACLcBGAsYHQ/w640-h554/Screenshot_171.png]]
+
