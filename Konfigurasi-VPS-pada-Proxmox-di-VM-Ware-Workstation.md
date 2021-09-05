@@ -1,3 +1,5 @@
+[[https://1.bp.blogspot.com/-tDJJCSPk3QU/YS5Sb7ZdYhI/AAAAAAAANuQ/XNf0JEBXLlsjvEizs42VZQneEqOkcjvuwCLcBGAsYHQ/w640-h240/proxmox-logo-png-2.png]]
+
 # Apa itu VPS
 
 Virtual Private Server (VPS) adalah server pribadi yang keseluruhan resource-nya hanya digunakan oleh satu pengguna saja dan tidak dipengaruhi oleh pengguna lain. Pengguna dapat mengelola secara penuh semua konfigurasi dan resource yang ada pada VPS dan melakukan apa pun yang diinginkan.
