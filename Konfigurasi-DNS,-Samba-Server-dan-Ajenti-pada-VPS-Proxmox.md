@@ -1,0 +1,86 @@
+[[https://1.bp.blogspot.com/-tDJJCSPk3QU/YS5Sb7ZdYhI/AAAAAAAANuQ/XNf0JEBXLlsjvEizs42VZQneEqOkcjvuwCLcBGAsYHQ/w640-h240/proxmox-logo-png-2.png]]
+
+# Langkah - Langkah Konfigurasi
+
+1.Jalankan VM Ware Workstation kemudian jalankan virtual machine Proxmoxnya.
+
+[[https://1.bp.blogspot.com/-g-g_Xp1Vu7o/YSy5ah1oA7I/AAAAAAAANp8/f1qas97CnNU01-tPzCDV52xBNuXDgl8VgCLcBGAsYHQ/w640-h380/Screenshot_30.png]]
+
+2. Kemudian buka browser pada device client kemudian masukan`https://` diikuti dengan ip address dari Proxmoxnya dan juga port defaultnya yaitu `8006`. Jika sudah muncul tampilan `your connection is not private` maka pilih advanced.
+
+[[https://1.bp.blogspot.com/-ABrm2hss1l8/YSy5axlJegI/AAAAAAAANqE/wtsk8c96agQzQGItC8mrNFRXa8REIOFkwCLcBGAsYHQ/w640-h378/Screenshot_32.png]]
+
+3. Klik `Processed to 192.168.43.140 (unsafe)` untuk masuk ke web proxmox.
+
+[[https://1.bp.blogspot.com/-r_voiFhJdQA/YSy5bPdAgQI/AAAAAAAANqI/kaPK4tN8eJQsyWnps96v06MUgRtGlvWZwCLcBGAsYHQ/w640-h378/Screenshot_33.png]]
+
+4. Login menggunakan user root beserta password yang sudah dikonfigurasi.
+
+[[https://1.bp.blogspot.com/-GIkpZH1cWaU/YSy5bljiszI/AAAAAAAANqQ/xHMp2eZmzeIidza_fFWczowghCiXXyhfACLcBGAsYHQ/w640-h314/Screenshot_35.png]]
+
+5. Klik `ok` saja pada bagian ini.
+
+[[https://1.bp.blogspot.com/-He6o-d7QlEQ/YSy5b_9ttpI/AAAAAAAANqU/GJ29tCae8J0hYvZ36Sn3CV2HVPgeK0_NACLcBGAsYHQ/w640-h134/Screenshot_36.png]]
+
+6. Masuk ke menu pve > local > CT template kemudian klik templates.
+
+[[https://1.bp.blogspot.com/-NCHpXpGeJC0/YTJC8WJQTGI/AAAAAAAANz4/eMrQAhF-5QYQYpwDEUp5t2iOxewa3YV3gCLcBGAsYHQ/w640-h364/Screenshot_83.png]]
+
+7. Cari Debian10 standard, jika sudah download terlebih dahulu templatenya.
+
+[[https://1.bp.blogspot.com/-jA11fIE2LbM/YTJC81l4jkI/AAAAAAAAN0A/YogmMkpKDdAqKpZgm-cV0NBxCMXzzLIzQCLcBGAsYHQ/w640-h430/Screenshot_84.png]]
+
+8. Tunggu proses download template hingga muncul tulisan `TASK OK` yang artinya template sudah berhasil di download.
+
+[[https://1.bp.blogspot.com/-m50Tgl5vNCY/YTJC9CDtsbI/AAAAAAAAN0E/JZEf1HOSAB4zuXwKPqDMfQ1lCvYvORcEQCLcBGAsYHQ/w640-h398/Screenshot_86.png]]
+
+9. Buat terlebih dahulu container yang nantinya akan di konfigurasi DNS, Samba Server dan Ajenti di proxmox.
+
+[[https://1.bp.blogspot.com/-NVXLyVsnv8I/YTJC9q0yIQI/AAAAAAAAN0I/mD5hkURi58kkYtWZZY9ESrr_Cc8Wh6A9QCLcBGAsYHQ/w640-h346/Screenshot_88.png]]
+
+10. Kemudian masukan hostname dan password.
+
+**Samba Server**
+
+[[https://1.bp.blogspot.com/-mYSecaudYA0/YTJCo-q0duI/AAAAAAAANvE/5vwfPXJRJWQr6kh-r_qxU6OTxHvUQEYJgCLcBGAsYHQ/w640-h462/Screenshot_110.png]]
+
+**Ajenti**
+
+[[https://1.bp.blogspot.com/-49crGto4SFM/YTJCrsATwsI/AAAAAAAANvw/Nm0VNlhmhscw1E-KxM_kh1Tk9s3rqcvjgCLcBGAsYHQ/w640-h468/Screenshot_121.png]]
+
+**DNS**
+
+[[https://1.bp.blogspot.com/-nJ3elZ7Jkog/YTJCuYq0Z1I/AAAAAAAANwc/i5GPaNJYYsoFVN2EHX2LdGkHwn6HOVm2ACLcBGAsYHQ/w640-h466/Screenshot_131.png]]
+
+11. Kemudian gunakan Template yang tadi sudah di download.
+
+[[https://1.bp.blogspot.com/-JyyzKcXWm2M/YTJCuLzt2ZI/AAAAAAAANwY/p2d6dndW_j4Mmwa9QHPw-O0WYFWaih3_gCLcBGAsYHQ/w640-h468/Screenshot_132.png]]
+
+12. Kemudian ubah ukuran `root disk` sesuai dengan yang dibutuhkan.
+
+[[https://1.bp.blogspot.com/-fEfBVf3Ej1U/YTJC-SpY0SI/AAAAAAAAN0Y/QqnjwPbSmc4cH36Quk-O2EA_CVXE5y2ngCLcBGAsYHQ/w640-h468/Screenshot_91.png]]
+
+13. gunakan corenya hanya 1 saja.
+
+[[https://1.bp.blogspot.com/-FmPhYON09I4/YTJC-42GGQI/AAAAAAAAN0g/G3Wk6IQ64vwY5pL9n8rkQiH8lRT66D9MwCLcBGAsYHQ/w640-h464/Screenshot_93.png]]
+
+14. gunakan spek dari memory dan swab sebesar 512 MB saja karena Proxmoxnya berbasis CLI.
+
+[[https://1.bp.blogspot.com/-V5lmFZExxZc/YTJC_JeasuI/AAAAAAAAN0k/-H6GnBK-fIw7rjJ-wUiagMtBS-YXYp8YwCLcBGAsYHQ/w640-h464/Screenshot_94.png]]
+
+15. Kemudian masukan IP Address untuk masing masing Container, harus berbeda IP Addressnya agar tidak nabrak.
+
+**Samba Server**
+
+[[https://1.bp.blogspot.com/-Z80Ve204eWk/YTJCqKR1vvI/AAAAAAAANvY/FhaXJF3KU6EOFBgC0xGYxOwWHFcNLB2GACLcBGAsYHQ/w640-h466/Screenshot_115.png]]
+
+**Ajenti**
+
+[[https://1.bp.blogspot.com/-CCQ48JhajEA/YTJCs_FsV_I/AAAAAAAANwE/xsXgfzkUbjgzMm7tNh5yjPUYptgFNQ6vACLcBGAsYHQ/w640-h470/Screenshot_126.png]]
+
+**DNS**
+
+[[https://1.bp.blogspot.com/-a_d_RFVklMs/YTJCvUom8HI/AAAAAAAANws/Yn3sc_LPcf4HYrREtTQgB8QlS3G0O4sHQCLcBGAsYHQ/w640-h470/Screenshot_136.png]]
+
+16. 
+
