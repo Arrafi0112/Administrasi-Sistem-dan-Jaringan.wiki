@@ -5,7 +5,6 @@
 2. Chek ip address dari ubuntunya dengan 'ip a', catat ip pada enp0s3 karena ip tersebut yang akan digunakan untuk meremote dan juga sebagai konfigurasi dari VPN.
 
 
-
 3. Kemudian login lagi menggunakan super user 'sudo su'
 
 [[https://blogger.googleusercontent.com/img/a/AVvXsEg0CZsda_ytLWcame4BTaLkoRfShi_q7_PpugS5pQd7nrlzQlT0w5mKZFG8FoIhE8CG98ZBOzxHfG6zbK2ekfKo7r8_jTAeOO47KfFJxlexoSS_erzSEDp129q3VSZLsh-PxFxvn1I2C78n7NLUNK5tp72WMqZi4Gp061uj2KiYfpvjcycw0hrPH35aTQ=w640-h518]]
