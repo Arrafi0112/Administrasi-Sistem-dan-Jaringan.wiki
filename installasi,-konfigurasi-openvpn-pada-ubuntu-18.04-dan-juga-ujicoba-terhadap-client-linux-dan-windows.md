@@ -1,3 +1,11 @@
+OpenVPN adalah sistem jaringan pribadi virtual (VPN) yang menerapkan teknik untuk membuat koneksi point-to-point atau situs-ke-situs yang aman dalam konfigurasi yang dirutekan atau dijembatani dan fasilitas akses jarak jauh. Ini mengimplementasikan aplikasi klien dan server .
+
+OpenVPN memungkinkan rekan - rekan untuk mengotentikasi satu sama lain menggunakan kunci rahasia , sertifikat , atau nama pengguna / kata sandi yang dibagikan sebelumnya . Ketika digunakan dalam konfigurasi multiclient-server, memungkinkan server untuk merilis sertifikat otentikasi untuk setiap klien, menggunakan tanda tangan dan otoritas sertifikat .
+
+Ini menggunakan perpustakaan enkripsi OpenSSL secara ekstensif, serta protokol TLS , dan berisi banyak fitur keamanan dan kontrol. Ini menggunakan protokol keamanan khusus [11] yang menggunakan SSL/TLS untuk pertukaran kunci. Ia mampu melintasi penerjemah alamat jaringan (NAT) dan firewall.
+
+# Konfigurasi 
+
 1. jalankan virtual machine ubuntunya kemudian login menggunakan super user 'sudo su'.
 
 ![openvpn1](https://blogger.googleusercontent.com/img/a/AVvXsEhnA242kl0y5szNHu_lA1qdrOwJKy0djqTSraEfRC-g4rcaNIkWwFFa48jrRsGdDB7l5jefrDc2xbGpQWsuTyZheLL2iKM2pM1_apdc4pCymj9ioL7H-SNntOzEngqqAypa9zNqlqH5YxFtihf9qjhu0HmemT0fDAW6ABUuu16A3MVtzusiKCZK9s5dFw=w640-h458)
