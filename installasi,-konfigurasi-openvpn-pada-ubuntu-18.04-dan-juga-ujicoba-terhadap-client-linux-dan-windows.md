@@ -1,6 +1,6 @@
 1. jalankan virtual machine ubuntunya kemudian login menggunakan super user 'sudo su'.
-![openvpn1]
-(https://blogger.googleusercontent.com/img/a/AVvXsEhnA242kl0y5szNHu_lA1qdrOwJKy0djqTSraEfRC-g4rcaNIkWwFFa48jrRsGdDB7l5jefrDc2xbGpQWsuTyZheLL2iKM2pM1_apdc4pCymj9ioL7H-SNntOzEngqqAypa9zNqlqH5YxFtihf9qjhu0HmemT0fDAW6ABUuu16A3MVtzusiKCZK9s5dFw=w640-h458)
+
+![openvpn1](https://blogger.googleusercontent.com/img/a/AVvXsEhnA242kl0y5szNHu_lA1qdrOwJKy0djqTSraEfRC-g4rcaNIkWwFFa48jrRsGdDB7l5jefrDc2xbGpQWsuTyZheLL2iKM2pM1_apdc4pCymj9ioL7H-SNntOzEngqqAypa9zNqlqH5YxFtihf9qjhu0HmemT0fDAW6ABUuu16A3MVtzusiKCZK9s5dFw=w640-h458)
 
 2. Chek ip address dari ubuntunya dengan 'ip a', catat ip pada enp0s3 karena ip tersebut yang akan digunakan untuk meremote dan juga sebagai konfigurasi dari VPN.
 
@@ -8,13 +8,10 @@
 
 3. Kemudian login lagi menggunakan super user 'sudo su'
 
-![openvpn3]
-(https://blogger.googleusercontent.com/img/a/AVvXsEg0CZsda_ytLWcame4BTaLkoRfShi_q7_PpugS5pQd7nrlzQlT0w5mKZFG8FoIhE8CG98ZBOzxHfG6zbK2ekfKo7r8_jTAeOO47KfFJxlexoSS_erzSEDp129q3VSZLsh-PxFxvn1I2C78n7NLUNK5tp72WMqZi4Gp061uj2KiYfpvjcycw0hrPH35aTQ=w640-h518)
+![openvpn3](https://blogger.googleusercontent.com/img/a/AVvXsEg0CZsda_ytLWcame4BTaLkoRfShi_q7_PpugS5pQd7nrlzQlT0w5mKZFG8FoIhE8CG98ZBOzxHfG6zbK2ekfKo7r8_jTAeOO47KfFJxlexoSS_erzSEDp129q3VSZLsh-PxFxvn1I2C78n7NLUNK5tp72WMqZi4Gp061uj2KiYfpvjcycw0hrPH35aTQ=w640-h518)
 
 4. Masuk ke dalam direktori repo: 'nano /etc/apt/sources.list', lalu tambahkan repo untuk ubuntu 18.04.
-
-![openvpn4]
-(https://blogger.googleusercontent.com/img/a/AVvXsEhTLjYB7nwmxU7-3g9z8VrXWaXoDZY4Q3t1ea1UfHj7zuPRnGawzPOUv6p5TFUGvTKnAuf9XPdhf3Pb8I1x1_tvWrwEgq6ceYXhrXg1LlxbKu2GR9kr_eV0SUmVNtJ_JWmoWxxq5r7JfhValMii7H4z_3QGoLypbYXet2xJPbkh4c9otUP9uKpKVCqviQ=w640-h360)
+![openvpn4](https://blogger.googleusercontent.com/img/a/AVvXsEhTLjYB7nwmxU7-3g9z8VrXWaXoDZY4Q3t1ea1UfHj7zuPRnGawzPOUv6p5TFUGvTKnAuf9XPdhf3Pb8I1x1_tvWrwEgq6ceYXhrXg1LlxbKu2GR9kr_eV0SUmVNtJ_JWmoWxxq5r7JfhValMii7H4z_3QGoLypbYXet2xJPbkh4c9otUP9uKpKVCqviQ=w640-h360)
 
 5. Setelah memasukan repo, lakukan update: 'apt-get update'.
 
@@ -22,8 +19,7 @@
 
 6. Karena file openvpnnya berada di platform github maka install terlebih dahulu gitnya: apt-get install git.
 
-![openvpn6]
-(https://blogger.googleusercontent.com/img/a/AVvXsEjQ7i0kP8vU9_IsH2hmcuWGMKdqcbAQEEA81dGuznmbtqJiPxH-xmHfSlKkCHXFGzAiOPgTjIgQM7Uv2Tg8Pu8JBj5Ly9DyK-Q0CYE4E9x1tCNwlFvfmn4Pgf5uoqClR5ZhM2RUWsDrdKvJRVGe4VM35FuCeZua9RjI26fftCYsr5o9iqZ3e7Tj4RerKg=w640-h210)
+![openvpn6](https://blogger.googleusercontent.com/img/a/AVvXsEjQ7i0kP8vU9_IsH2hmcuWGMKdqcbAQEEA81dGuznmbtqJiPxH-xmHfSlKkCHXFGzAiOPgTjIgQM7Uv2Tg8Pu8JBj5Ly9DyK-Q0CYE4E9x1tCNwlFvfmn4Pgf5uoqClR5ZhM2RUWsDrdKvJRVGe4VM35FuCeZua9RjI26fftCYsr5o9iqZ3e7Tj4RerKg=w640-h210)
 
 7. Kemudian download file openvpnnya:'git clone https://github.com/Nyr/openvpn-install.git'
 
