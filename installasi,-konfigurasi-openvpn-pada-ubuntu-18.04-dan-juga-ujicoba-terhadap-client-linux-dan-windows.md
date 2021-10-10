@@ -56,27 +56,27 @@
 
 15. setelah sudah terhubung kemudian cari file konfigurasi openvpn lalu drag menuju penyimpanan komputer fisik.
 
-[[https://blogger.googleusercontent.com/img/a/AVvXsEiADwZlyG4Li3sdpEMYZRCxp59hcu_wrjWKv_WU5NvgGcrmQZwaWmNlYEyuMs5w14DVemRDj4l76Ux9_fQAH-vm8I2FZXVoJUcykehzcwxIS7xubIomoKrXcqKe_88nYdMYQNKKZaMhbtveYz00lpAutMSEjK0tKR8a1ppj0ORqXytdk-zKMqzlH3zvgw=w640-h368]]
+![openvpn15](https://blogger.googleusercontent.com/img/a/AVvXsEiADwZlyG4Li3sdpEMYZRCxp59hcu_wrjWKv_WU5NvgGcrmQZwaWmNlYEyuMs5w14DVemRDj4l76Ux9_fQAH-vm8I2FZXVoJUcykehzcwxIS7xubIomoKrXcqKe_88nYdMYQNKKZaMhbtveYz00lpAutMSEjK0tKR8a1ppj0ORqXytdk-zKMqzlH3zvgw=w640-h368)
 
 16. Jalankan Virtual machine Linux Gui kemudian buka terminal dan login menggunakan super user.
 
-[[https://blogger.googleusercontent.com/img/a/AVvXsEgDjndHhmm6NM61KBzUb9EvwZrnyJgm6kKRA92nWRa8XSp1NlsNNmwmUDG3J7TxL58MibhyWjCUgpq8gPLkVs7ODQTCl9C_GfBDR_yOlmlcN3ypBLpylmTjJjRutVPiHnhw2ABJoQl_GVEft3FiHDqYhambBYpLWI7pWV3PzhAqRuo7abT413UUsITzSw=w640-h135]]
+![openvpn16](https://blogger.googleusercontent.com/img/a/AVvXsEgDjndHhmm6NM61KBzUb9EvwZrnyJgm6kKRA92nWRa8XSp1NlsNNmwmUDG3J7TxL58MibhyWjCUgpq8gPLkVs7ODQTCl9C_GfBDR_yOlmlcN3ypBLpylmTjJjRutVPiHnhw2ABJoQl_GVEft3FiHDqYhambBYpLWI7pWV3PzhAqRuo7abT413UUsITzSw=w640-h135)
 
 17. Check terlebih dahulu enp0s3 atau bridge adapternya:'ip a'.
 
-[[https://blogger.googleusercontent.com/img/a/AVvXsEhqmM1xz6CiRjA6KrfctiVrhQQquKR3vKprBjwc48f58ixPPCm3FeBaeV9TWdIAQmc5js32LhgzSI4CdQNuhBxoebdQ7AfcbD67GCPuXxyCOsbYztgGhPelmP5Q_icuM0FNHDlGJ3biPXP-d_T7-0zw6AKq8PWk4fUvVRkxA4Ty6r3eAH_VT0pDQCwrHg=w640-h308]]
+![openvpn17](https://blogger.googleusercontent.com/img/a/AVvXsEhqmM1xz6CiRjA6KrfctiVrhQQquKR3vKprBjwc48f58ixPPCm3FeBaeV9TWdIAQmc5js32LhgzSI4CdQNuhBxoebdQ7AfcbD67GCPuXxyCOsbYztgGhPelmP5Q_icuM0FNHDlGJ3biPXP-d_T7-0zw6AKq8PWk4fUvVRkxA4Ty6r3eAH_VT0pDQCwrHg=w640-h308)
 
 18. Selanjutnya masuk ke direktori repositori di '/etc/apt/sources.list' lalu tambahkan repositori debian sesuai versinya.
 
-[[https://blogger.googleusercontent.com/img/a/AVvXsEhAYvRhp_KEZpAVmc5bmOqjr5k6r3BJ1bT2I42Lfe-2UxBWqbBtQxMYG26N_4AIhS2J3k8nFSg4TwyhSyiDoMF5oG-ykuGEh2R4d4vofHYObPB9_Oq6UH4e9-dXgDHu0mqhRGUg59ZHUn0GpfvS92pQAK3hh8-D6ZJ3vr8bVGJYfav2bWUklBAQfKLxsQ=w640-h192]]
+![openvpn18](https://blogger.googleusercontent.com/img/a/AVvXsEhAYvRhp_KEZpAVmc5bmOqjr5k6r3BJ1bT2I42Lfe-2UxBWqbBtQxMYG26N_4AIhS2J3k8nFSg4TwyhSyiDoMF5oG-ykuGEh2R4d4vofHYObPB9_Oq6UH4e9-dXgDHu0mqhRGUg59ZHUn0GpfvS92pQAK3hh8-D6ZJ3vr8bVGJYfav2bWUklBAQfKLxsQ=w640-h192)
 
 19. Lakukan update pada repositorinya:'apt-get update'
 
-[[https://blogger.googleusercontent.com/img/a/AVvXsEjYXOZRbk4NHOTmEWCBE9qXIv0P0F5AEL58jnRv8yobNPV6US7AMR-rMd5mh029i8enKTL5Swq-WnTPQT1Swk1u3e_9h2PbVXvsMF8TTICfJ7ZTuErnc2v17GPPd3V5_JpLw90azM_CCGzJGhKe7mLynNZRhSwbj2n8ZotzPn_0FRdrfOy_gEJSQOZd4w=w640-h98]]
+![openvpn19](https://blogger.googleusercontent.com/img/a/AVvXsEjYXOZRbk4NHOTmEWCBE9qXIv0P0F5AEL58jnRv8yobNPV6US7AMR-rMd5mh029i8enKTL5Swq-WnTPQT1Swk1u3e_9h2PbVXvsMF8TTICfJ7ZTuErnc2v17GPPd3V5_JpLw90azM_CCGzJGhKe7mLynNZRhSwbj2n8ZotzPn_0FRdrfOy_gEJSQOZd4w=w640-h98)
 
 20. Setelah di update reponya lalu install openvpn melalui terminal:'apt-get install openvpn'
 
-[[https://blogger.googleusercontent.com/img/a/AVvXsEjIy5jAxDRzumrEXx8S43NAPpdKjwK09cZi_E6NDIwBpdO-P_p0dvamOoY5I5j_T0DwFq4w8TsXYcKmY5ziPFJndtoyWCcWm5nZmOw-wC4Fkgm7aFvHenR4St9hl8nYloNTmzk434NneWdm8auULiDU-VjIA94mPyRoRgqBSFP_wVwOarz-6teChV7hGg=w640-h250]]
+![openvpn20](https://blogger.googleusercontent.com/img/a/AVvXsEjIy5jAxDRzumrEXx8S43NAPpdKjwK09cZi_E6NDIwBpdO-P_p0dvamOoY5I5j_T0DwFq4w8TsXYcKmY5ziPFJndtoyWCcWm5nZmOw-wC4Fkgm7aFvHenR4St9hl8nYloNTmzk434NneWdm8auULiDU-VjIA94mPyRoRgqBSFP_wVwOarz-6teChV7hGg=w640-h250)
 
 21. Jika dimintai untuk memasukan dvd debiannya, masukan terlebih dahulu lalu tekan enter.
 
