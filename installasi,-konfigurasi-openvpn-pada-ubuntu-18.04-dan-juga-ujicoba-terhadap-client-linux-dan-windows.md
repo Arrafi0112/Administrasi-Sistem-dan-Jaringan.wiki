@@ -28,11 +28,11 @@
 
 8. Masuk ke direktori openvpn:'cd openvpn-install' lalu tambahkan permission execute pada file openvpn-install.sh; chmod +x openvpn-install.sh.
 
-[[https://blogger.googleusercontent.com/img/a/AVvXsEhgsCN56sYOancdXgARiUW7sPENdIJAitUc_UjxgoR3seq0L3ji29GHAPuP28thLCnJkotCwYJvCEsSuxfg9oFEBjqTNgBlc2G7ZJ049Z4nJ0GC9dVyZDKd2m7_3iHJkQ3gey2Bf2iqZcYntkzaLxoMkrNUxSTt2Ip4bhORvCp9HTj_knzGGylt0D2AAQ=w640-h74]]
+![openvpn8](https://blogger.googleusercontent.com/img/a/AVvXsEhgsCN56sYOancdXgARiUW7sPENdIJAitUc_UjxgoR3seq0L3ji29GHAPuP28thLCnJkotCwYJvCEsSuxfg9oFEBjqTNgBlc2G7ZJ049Z4nJ0GC9dVyZDKd2m7_3iHJkQ3gey2Bf2iqZcYntkzaLxoMkrNUxSTt2Ip4bhORvCp9HTj_knzGGylt0D2AAQ=w640-h74)
 
 9. Lakukan penginstallan openvpn menggunakan bash:./openvpn-install.sh'.
 
-[[https://blogger.googleusercontent.com/img/a/AVvXsEjkDygPlcgo5nZcYlBriuIoMcFupJEmzW9L5IyjldXnNCnnS2y-NCGs3sYbL2ya3L6IDq2UN_bBqM4ZHuYAXx2_eAAstqrZvQmXOE8FrM5dyTM2ntle_sm78ND5m5Wra8d-trG4RiufgKEZ7cja-CfBUNzkKrF07mn2gIJyDBM0bDQzOJiE6ELHYRTwVQ=w640-h32]]
+![openvpn9](https://blogger.googleusercontent.com/img/a/AVvXsEjkDygPlcgo5nZcYlBriuIoMcFupJEmzW9L5IyjldXnNCnnS2y-NCGs3sYbL2ya3L6IDq2UN_bBqM4ZHuYAXx2_eAAstqrZvQmXOE8FrM5dyTM2ntle_sm78ND5m5Wra8d-trG4RiufgKEZ7cja-CfBUNzkKrF07mn2gIJyDBM0bDQzOJiE6ELHYRTwVQ=w640-h32)
 
 10. Masukan IP Address dari enp0s3 pada Public IPv4 address / hostname, selanjutnya gunakan protokol udp dan port yang digunakan adalah 1194 atau bisa di enter saja untuk menggunakan konfigurasi default. Lalu pada DNS gunakan DNS Google dan tambahkan nama untuk client openvpnnya.
 
