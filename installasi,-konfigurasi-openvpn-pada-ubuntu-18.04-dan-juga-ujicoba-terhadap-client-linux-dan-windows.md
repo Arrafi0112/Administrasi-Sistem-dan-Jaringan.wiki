@@ -80,31 +80,31 @@
 
 21. Jika dimintai untuk memasukan dvd debiannya, masukan terlebih dahulu lalu tekan enter.
 
-[[https://blogger.googleusercontent.com/img/a/AVvXsEjagW4jvOMBNV0z3BNfC5rP--lbah4iWwKeFdAQ11ufcHk8eGCDtrZTBm924ALmzMlJ4f3C4cM_YkLo8Y1ZtrsAKe1Bv7cz4gDF_O7XkxTJmR7_usDeCP35UdGje7QyIQBy9eJWDb3SUK0gLP1SOSHaoVRwXntzozxhAvtQiz3y-6vA39Zrdvj2Knh1aQ=w640-h44]]
+![openvpn21](https://blogger.googleusercontent.com/img/a/AVvXsEjagW4jvOMBNV0z3BNfC5rP--lbah4iWwKeFdAQ11ufcHk8eGCDtrZTBm924ALmzMlJ4f3C4cM_YkLo8Y1ZtrsAKe1Bv7cz4gDF_O7XkxTJmR7_usDeCP35UdGje7QyIQBy9eJWDb3SUK0gLP1SOSHaoVRwXntzozxhAvtQiz3y-6vA39Zrdvj2Knh1aQ=w640-h44)
 
 22. Buka lagi aplikasi winscpnya dan buat new session atau new site, kemudian masukan IP Address dari debian gui dan juga usernya.
 
-[[https://blogger.googleusercontent.com/img/a/AVvXsEg7l2nnW_gptFAZAJQ7brd036CHtxR51HP5RQCAAS80FJtoNk7BFBf8r0X5IDI0XPvAgmsKLyirKAFHWEnIFVxuUcYjHnKjiPjCLT9GJ7K9ZC6GoiuDw4P6ZVuvKYBTOvxNyMaW5jfymjn6ufNni_HIBzCxZhH9tAndFNkNTP1sEvVYda6PRqEER3cpsA=w640-h432]]
+![openvpn22](https://blogger.googleusercontent.com/img/a/AVvXsEg7l2nnW_gptFAZAJQ7brd036CHtxR51HP5RQCAAS80FJtoNk7BFBf8r0X5IDI0XPvAgmsKLyirKAFHWEnIFVxuUcYjHnKjiPjCLT9GJ7K9ZC6GoiuDw4P6ZVuvKYBTOvxNyMaW5jfymjn6ufNni_HIBzCxZhH9tAndFNkNTP1sEvVYda6PRqEER3cpsA=w640-h432)
 
 23. Kemudian drag konfigurasi openvpn ke session debian gui.
 
-[[https://blogger.googleusercontent.com/img/a/AVvXsEg68_DV1hHDwXjPGuptJ62r-f6fJCqOW0bjqdMglUur40TVYz9YG5PcQQr8nSspXpX8IEXtHsm2d8tKT4jhxqVCjwmaj-ofzu0Ll9phi8FHN3Ie-hLVAZGSzjB5ig1qM6O_eYjgDSyATSqud2GP_NoDUSXl2fyzltNhkWHu7-2saQSPzFFUl0MFtgY2PQ=w640-h380]]
+![openvpn23](https://blogger.googleusercontent.com/img/a/AVvXsEg68_DV1hHDwXjPGuptJ62r-f6fJCqOW0bjqdMglUur40TVYz9YG5PcQQr8nSspXpX8IEXtHsm2d8tKT4jhxqVCjwmaj-ofzu0Ll9phi8FHN3Ie-hLVAZGSzjB5ig1qM6O_eYjgDSyATSqud2GP_NoDUSXl2fyzltNhkWHu7-2saQSPzFFUl0MFtgY2PQ=w640-h380)
 
 24. Masuk ke File dari Debiannya kemudian cari konfigurasi openvpn yang sudah dipindahkan lalu copy file tersebut.
 
-[[https://blogger.googleusercontent.com/img/a/AVvXsEh2Z5JJx2vVQHYuHE9l9S1M6KqmkAV_G90uj816JwD00oPSrKn9WOftaXRkyUUpVR9qIIzC9uT4y1RrcWhbDTTziltofkmP5Ijou8wBaf6BcsOMTTSPX05jr2zxV2riVQDk6U6u34MWjMdaGr1TZGhQcqCf8D-xtrxPndD21cbYzAgOiAkv2a5sQ6SBEA=w640-h476]]
+![openvpn24](https://blogger.googleusercontent.com/img/a/AVvXsEh2Z5JJx2vVQHYuHE9l9S1M6KqmkAV_G90uj816JwD00oPSrKn9WOftaXRkyUUpVR9qIIzC9uT4y1RrcWhbDTTziltofkmP5Ijou8wBaf6BcsOMTTSPX05jr2zxV2riVQDk6U6u34MWjMdaGr1TZGhQcqCf8D-xtrxPndD21cbYzAgOiAkv2a5sQ6SBEA=w640-h476)
 
 25. Kemudian import konfigurasi openvpnnya dengan perintah:'openvpn --config '(copy filenames konfigurasi openvpnnya)'
 
-[[https://blogger.googleusercontent.com/img/a/AVvXsEgR45SIN9U2L-eyht0YpgbrcYgdeOOX9hGyYbv7drPP3aZilhj3YYAyGVamCDGXKrtfnq1dkWkPD93kzm-5HAGaRk_qJYhvgj0yQvBW47CJIQbpQ0QtBTZxsuA4_I5dGpDXi5C2ymxqZNHQ2d3dQxhW0Px0BvLEjBxd1CEK3zTFmEjtxojg_kL89GQGLQ=w640-h20]]
+![openvpn25](https://blogger.googleusercontent.com/img/a/AVvXsEgR45SIN9U2L-eyht0YpgbrcYgdeOOX9hGyYbv7drPP3aZilhj3YYAyGVamCDGXKrtfnq1dkWkPD93kzm-5HAGaRk_qJYhvgj0yQvBW47CJIQbpQ0QtBTZxsuA4_I5dGpDXi5C2ymxqZNHQ2d3dQxhW0Px0BvLEjBxd1CEK3zTFmEjtxojg_kL89GQGLQ=w640-h20)
 
 26. Jika openvpn berhasil terkoneksi maka IP Address dari ubuntu berhasil didapatkan dan terdapat tulisan 'Initialization sequence completed'.
 
-[[https://blogger.googleusercontent.com/img/a/AVvXsEi1624Ux0FccswMVOljLNHncMqbz1aAbgCC5yV_WqGD8yTyclWclauJdEkqD-lTR3U0cZcRh6mIgv5pywZM0wzhXoUMBQWDcP7cJIYeT6pln81bMjinqoaxmL6fwaF0R9xPmPLfdeLfYKZBU4pKQDmxIjy2FDxEw4myqEqGNOn40pp5SFZERbnzmk9vrA=w640-h194]]
+![openvpn26](https://blogger.googleusercontent.com/img/a/AVvXsEi1624Ux0FccswMVOljLNHncMqbz1aAbgCC5yV_WqGD8yTyclWclauJdEkqD-lTR3U0cZcRh6mIgv5pywZM0wzhXoUMBQWDcP7cJIYeT6pln81bMjinqoaxmL6fwaF0R9xPmPLfdeLfYKZBU4pKQDmxIjy2FDxEw4myqEqGNOn40pp5SFZERbnzmk9vrA=w640-h194)
 
 27. Masuk ke windows client dan pastikan jika windows client sudah menginstall aplikasi openvpn, jika sudah klik tombol show hidden icons lalu pilih gambar monitor.
 
-[[https://blogger.googleusercontent.com/img/a/AVvXsEgRY20XAfXRpb-hGCQhEQKW1Tw8W1sY56Z0yxmcEwugyPN7GUj3-rm6gX-AoV6ygIqM8tshCyY-rBP63BeR1MdmmEJTHVD1ZscyKIhsFRMlPU7G8_c9YKiSNbwhxxdhngGD8N1KXGmchBQ5lzmNiBzwlAUW86h9T9WcdwMcwfBGidcpftN35YZtRthNCQ=w640-h364]]
+![openvpn27](https://blogger.googleusercontent.com/img/a/AVvXsEgRY20XAfXRpb-hGCQhEQKW1Tw8W1sY56Z0yxmcEwugyPN7GUj3-rm6gX-AoV6ygIqM8tshCyY-rBP63BeR1MdmmEJTHVD1ZscyKIhsFRMlPU7G8_c9YKiSNbwhxxdhngGD8N1KXGmchBQ5lzmNiBzwlAUW86h9T9WcdwMcwfBGidcpftN35YZtRthNCQ=w640-h364)
 
 28. Klik kanan pada logo tersebut kemudian pilih import file.
 
