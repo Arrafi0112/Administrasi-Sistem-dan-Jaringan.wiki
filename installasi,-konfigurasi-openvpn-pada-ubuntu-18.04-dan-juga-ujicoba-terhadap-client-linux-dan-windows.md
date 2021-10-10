@@ -1,3 +1,5 @@
+# Apa itu OpenVpn
+
 OpenVPN adalah sistem jaringan pribadi virtual (VPN) yang menerapkan teknik untuk membuat koneksi point-to-point atau situs-ke-situs yang aman dalam konfigurasi yang dirutekan atau dijembatani dan fasilitas akses jarak jauh. Ini mengimplementasikan aplikasi klien dan server .
 
 OpenVPN memungkinkan rekan - rekan untuk mengotentikasi satu sama lain menggunakan kunci rahasia , sertifikat , atau nama pengguna / kata sandi yang dibagikan sebelumnya . Ketika digunakan dalam konfigurasi multiclient-server, memungkinkan server untuk merilis sertifikat otentikasi untuk setiap klien, menggunakan tanda tangan dan otoritas sertifikat .
