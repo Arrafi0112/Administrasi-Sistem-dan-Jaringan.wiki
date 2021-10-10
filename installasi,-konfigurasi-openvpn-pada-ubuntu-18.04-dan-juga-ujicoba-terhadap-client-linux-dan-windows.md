@@ -11,6 +11,7 @@
 ![openvpn3](https://blogger.googleusercontent.com/img/a/AVvXsEg0CZsda_ytLWcame4BTaLkoRfShi_q7_PpugS5pQd7nrlzQlT0w5mKZFG8FoIhE8CG98ZBOzxHfG6zbK2ekfKo7r8_jTAeOO47KfFJxlexoSS_erzSEDp129q3VSZLsh-PxFxvn1I2C78n7NLUNK5tp72WMqZi4Gp061uj2KiYfpvjcycw0hrPH35aTQ=w640-h518)
 
 4. Masuk ke dalam direktori repo: 'nano /etc/apt/sources.list', lalu tambahkan repo untuk ubuntu 18.04.
+
 ![openvpn4](https://blogger.googleusercontent.com/img/a/AVvXsEhTLjYB7nwmxU7-3g9z8VrXWaXoDZY4Q3t1ea1UfHj7zuPRnGawzPOUv6p5TFUGvTKnAuf9XPdhf3Pb8I1x1_tvWrwEgq6ceYXhrXg1LlxbKu2GR9kr_eV0SUmVNtJ_JWmoWxxq5r7JfhValMii7H4z_3QGoLypbYXet2xJPbkh4c9otUP9uKpKVCqviQ=w640-h360)
 
 5. Setelah memasukan repo, lakukan update: 'apt-get update'.
@@ -23,7 +24,7 @@
 
 7. Kemudian download file openvpnnya:'git clone https://github.com/Nyr/openvpn-install.git'
 
-[[https://blogger.googleusercontent.com/img/a/AVvXsEiry47gqPeTKfuAwWZtLFOdUXGfFxPcCEMlWQbddJp0goV2wWzCYYLZut0GbkUjpPAE9W1HJ-lwaV5FLyQ6cOz3HiS18aXX1z5QXQ0aQ79x0VfsIhYbO5GZ-XUav4mOmQ9WB01aBXAa25WdYGAi1ibm68b11I0JQZm1_ogXk3iI0K2Cv_W6pf36L9rXVQ=w640-h146]]
+![openvpn7](https://blogger.googleusercontent.com/img/a/AVvXsEiry47gqPeTKfuAwWZtLFOdUXGfFxPcCEMlWQbddJp0goV2wWzCYYLZut0GbkUjpPAE9W1HJ-lwaV5FLyQ6cOz3HiS18aXX1z5QXQ0aQ79x0VfsIhYbO5GZ-XUav4mOmQ9WB01aBXAa25WdYGAi1ibm68b11I0JQZm1_ogXk3iI0K2Cv_W6pf36L9rXVQ=w640-h146)
 
 8. Masuk ke direktori openvpn:'cd openvpn-install' lalu tambahkan permission execute pada file openvpn-install.sh; chmod +x openvpn-install.sh.
 
@@ -35,23 +36,23 @@
 
 10. Masukan IP Address dari enp0s3 pada Public IPv4 address / hostname, selanjutnya gunakan protokol udp dan port yang digunakan adalah 1194 atau bisa di enter saja untuk menggunakan konfigurasi default. Lalu pada DNS gunakan DNS Google dan tambahkan nama untuk client openvpnnya.
 
-[[https://blogger.googleusercontent.com/img/a/AVvXsEiqWDRMywkJlYzhwbO0pTdwEoSVyO7h-Y5J2e_Mr6kmk1SLmjX7zUXYEuGhLzuNFwKWAdy4ZwNzAJndwwFM1Kt7UDhaM5jD459jN2v-zrWlm4mqYsJtM1Cg84gE6y4Xyp39jf5MvmqGkzybOleeAv6owuksNsLUIzLUEQ3D-tSl--3I3x18QxTxKNeytw=w640-h392]]
+![openvpn10](https://blogger.googleusercontent.com/img/a/AVvXsEiqWDRMywkJlYzhwbO0pTdwEoSVyO7h-Y5J2e_Mr6kmk1SLmjX7zUXYEuGhLzuNFwKWAdy4ZwNzAJndwwFM1Kt7UDhaM5jD459jN2v-zrWlm4mqYsJtM1Cg84gE6y4Xyp39jf5MvmqGkzybOleeAv6owuksNsLUIzLUEQ3D-tSl--3I3x18QxTxKNeytw=w640-h392)
 
 11. Nanti akan muncul pilihan Restart service during package upgrades without asking, pada bagian ini pilih yes saja.
 
-[[https://blogger.googleusercontent.com/img/a/AVvXsEjAXc39sXneHk1no4t3U5Q74MmETYf56eBwfIZmxorMO3xRNz9F7MqrP1-pO5qpoZsTMARtJl5sGPPWNnoEnIKSD4Ctd4XMHT-duhEQVG7vI7B8WkSQtUXPcUK21kKbBdnH0_VzARdgfyl9gQSAX8T6Oo79SETe_TrsvC0kbqscCj4aw9XMRpXHnvs1CA=w640-h172]]
+![openvpn11](https://blogger.googleusercontent.com/img/a/AVvXsEjAXc39sXneHk1no4t3U5Q74MmETYf56eBwfIZmxorMO3xRNz9F7MqrP1-pO5qpoZsTMARtJl5sGPPWNnoEnIKSD4Ctd4XMHT-duhEQVG7vI7B8WkSQtUXPcUK21kKbBdnH0_VzARdgfyl9gQSAX8T6Oo79SETe_TrsvC0kbqscCj4aw9XMRpXHnvs1CA=w640-h172)
 
 12. Masuk ke direktori root karena konfigurasi openvpn clientnya disimpan di direktori tersebut:'cd /root' kemudian copy konfigurasi client openvpnnya ke direktori /home/(user): 'cp pongo-clientvpn.ovpn /home/pongo'.
 
-[[https://blogger.googleusercontent.com/img/a/AVvXsEjqT1L58yrJ-bDoMvaWs1uQJmzNXFM34TWQA6vRkqz-jYuNXHIlsQUuMXBsMvIIwg7AY_-ayc4adVU54XzpWeF2pZq6Dm_xVUAnW1bhzhdMfwrDt0aLv66FGicEpSUQAhw6hMAtETpDUch2U2h54KWrsDo7xTzYxgG1k9otu_3YZHs0-EJQ6PZzreuhBA=w640-h58]]
+![openvpn12](https://blogger.googleusercontent.com/img/a/AVvXsEjqT1L58yrJ-bDoMvaWs1uQJmzNXFM34TWQA6vRkqz-jYuNXHIlsQUuMXBsMvIIwg7AY_-ayc4adVU54XzpWeF2pZq6Dm_xVUAnW1bhzhdMfwrDt0aLv66FGicEpSUQAhw6hMAtETpDUch2U2h54KWrsDo7xTzYxgG1k9otu_3YZHs0-EJQ6PZzreuhBA=w640-h58)
 
 13. Buka aplikasi winscp kemudian gunakan protokol file SFTP lalu masukan ip address pada hostname dan jangan lupa masukan username dan password dari ubuntunya kemudian login.
 
-[[https://blogger.googleusercontent.com/img/a/AVvXsEijYWRNzZw5p63vr--aDFKmg9ZjC7Wi08eSX-sQn2cMuk1RL2K9MIjgnEYVxV3VZQs2UtuainVvMUfIl2ak9I58cqAhaNkj8L4bSVKdcx7usaJh1JmcIdaUN0fJqLvUoFpGBwjIVo6I81HOUympzOE4x4HEae9ghS10AwBzo8HGzeIl2mQfI3EqZtg6uQ=w640-h430]]
+![openvpn13](https://blogger.googleusercontent.com/img/a/AVvXsEijYWRNzZw5p63vr--aDFKmg9ZjC7Wi08eSX-sQn2cMuk1RL2K9MIjgnEYVxV3VZQs2UtuainVvMUfIl2ak9I58cqAhaNkj8L4bSVKdcx7usaJh1JmcIdaUN0fJqLvUoFpGBwjIVo6I81HOUympzOE4x4HEae9ghS10AwBzo8HGzeIl2mQfI3EqZtg6uQ=w640-h430)
 
 14. Jika muncul peringatan dari winscpnya, klik yes saja.
 
-[[https://blogger.googleusercontent.com/img/a/AVvXsEjoBp23Q9FloLMQat3azuSp-waZj3pX6CdR9fVdGNbmUwSMAs8MY6Y_RIRnTk9dm8sLQq66q5CRuy4hm8Vr7WOlXRmq6mubya2K_zW7IpBlooKDd5LC-u-UY7fY4e7O8wz7O0wgSRPixFnrooFHRl4GFcufG1JvDzFEudiwJVTX4O_5dWIZKQ1EjDcbFQ=w640-h472]]
+![openvpn14](https://blogger.googleusercontent.com/img/a/AVvXsEjoBp23Q9FloLMQat3azuSp-waZj3pX6CdR9fVdGNbmUwSMAs8MY6Y_RIRnTk9dm8sLQq66q5CRuy4hm8Vr7WOlXRmq6mubya2K_zW7IpBlooKDd5LC-u-UY7fY4e7O8wz7O0wgSRPixFnrooFHRl4GFcufG1JvDzFEudiwJVTX4O_5dWIZKQ1EjDcbFQ=w640-h472)
 
 15. setelah sudah terhubung kemudian cari file konfigurasi openvpn lalu drag menuju penyimpanan komputer fisik.
 
